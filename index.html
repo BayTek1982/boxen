@@ -130,6 +130,17 @@ h1 span{color:var(--gold)}
   </div>
 </div>
 <div class="list" id="list"></div>
+<style>
+.term{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--c);border-radius:14px;padding:12px 14px}
+.term + .term{margin-top:8px}
+.term .wann{font:800 12px var(--mono);letter-spacing:.06em;color:var(--c);text-transform:uppercase}
+.term b{font-size:16px;line-height:1.3;grid-column:1/-1}
+.term small{color:var(--muted);font-size:12.5px;grid-column:1/-1}
+.term .stat{font:700 10.5px var(--mono);letter-spacing:.08em;border:1px solid var(--c);color:var(--c);border-radius:6px;padding:3px 6px}
+</style>
+<div class="sec" style="margin-top:26px"><h2>Nächste Kämpfe</h2><span class="lab">Stand 12.12.2026</span></div>
+<div id="termine"></div>
+<p class="hint">Fest = Termin offiziell bestätigt · Geplant = erwartet, aber noch nicht unterschrieben · Im Gespräch = nur angekündigt.</p>
 </section>
 
 <!-- ============ BOXER-DETAIL ============ -->
@@ -417,7 +428,23 @@ try{
   if(von){$('back').classList.remove('hid');try{sessionStorage.setItem('von-start','1')}catch(e){}}
 }catch(e){}
 
-liste();zeige();
+/* Nächste Kämpfe: [Datum JJJJ-MM-TT oder '', Anzeige-Zeitraum, Boxer A, Boxer B, Titel, Ort, Status, Hinweis] */
+var TERMINE=[
+['2027-01-30','','Daniel Dubois','Joseph Parker','WBO-Weltmeisterschaft','Manchester','FEST','Dubois verteidigt seinen Titel zum zweiten Mal.'],
+['','1. Quartal 2027','Filip Hrgović','Frank Sánchez','IBF-Weltmeisterschaft','Zagreb (geplant)','GEPLANT','Pflichtverteidigung – muss laut IBF bis 1. März 2027 stattfinden. Termin und Halle noch offen.'],
+['','Sommer 2027','Agit Kabayel','Daniel Dubois','Vereinigung WBC + WBO','Deutschland (im Gespräch)','IM GESPRÄCH','Nur wenn Dubois im Januar gegen Parker gewinnt.']
+];
+function termine(){
+  var heute=new Date();heute.setHours(0,0,0,0);
+  $('termine').innerHTML=TERMINE.map(function(t){
+    var c=t[6]==='FEST'?'green':t[6]==='GEPLANT'?'gold':'muted',wann=t[1],rest='';
+    if(t[0]){var a=t[0].split('-'),d=new Date(+a[0],a[1]-1,+a[2]),n=Math.round((d-heute)/864e5);
+      wann=a[2]+'.'+a[1]+'.'+a[0];rest=n>1?' · in '+n+' Tagen':n===1?' · morgen':n===0?' · heute':' · Ergebnis folgt'}
+    function nm(x){var o=byName[x];return o?'<button data-go="'+o.i+'" style="all:unset;cursor:pointer;border-bottom:1px dashed var(--line2)">'+esc(x)+'</button>':esc(x)}
+    return '<div class="term" style="--c:var(--'+c+')"><span class="wann">'+esc(wann)+rest+'</span><span class="stat">'+t[6]+'</span><b>'+nm(t[2])+' – '+nm(t[3])+'</b><small>'+esc(t[4])+' · '+esc(t[5])+'<br>'+esc(t[7])+'</small></div>';
+  }).join('');
+}
+liste();termine();zeige();
 </script>
 </body>
 </html>
