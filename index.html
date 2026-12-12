@@ -249,7 +249,7 @@ function steck(b){var x=BIO[b.i];if(!x)return '';
   var geb=tag(x[0]),h='<div class="box"><div class="lab">Steckbrief</div><dl class="bio"><dt>Geboren</dt><dd>'+x[0]+'</dd><dt>Geburtsort</dt><dd>'+esc(x[1])+'</dd>';
   if(x[2])h+='<dt>Gestorben</dt><dd>'+x[2]+' · mit '+jahre(geb,tag(x[2]))+' Jahren</dd>';
   else h+='<dt>Alter</dt><dd>'+jahre(geb,new Date())+' Jahre</dd>';
-  h+='<dt>Land</dt><dd>'+fl(b.f,20)+' '+esc(LAND[b.f])+'</dd><dt>Erster Titel</dt><dd>'+b.y+' · mit '+(b.y-geb.getFullYear())+' oder '+(b.y-geb.getFullYear()-1)+' Jahren</dd></dl>';
+  h+='<dt>Land</dt><dd>'+fl(b.f,20)+' '+esc(LAND[b.f])+'</dd><dt>Erster Titel</dt><dd>'+b.y+'</dd></dl>';
   var w=encodeURIComponent(x[3]||b.n.replace(/[„“]/g,'"')),bild=encodeURIComponent(b.n.replace(/„[^“]*“ /,'')+' boxer');
   h+='<div class="links"><a class="lk" target="_blank" rel="noopener" href="https://de.wikipedia.org/w/index.php?search='+w+'">Wikipedia öffnen ›</a><a class="lk" target="_blank" rel="noopener" href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search='+bild+'">Bilder ansehen ›</a></div><p class="hint">Die Links öffnen Wikipedia und die freie Bildersammlung Wikimedia Commons.</p></div>';
   return h}
