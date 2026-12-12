@@ -105,6 +105,7 @@ h1 span{color:var(--gold)}
 .rec{flex:none;text-align:right;font:800 15px var(--mono)}
 .rec small{display:block;font:700 10.5px var(--mono);color:var(--red);letter-spacing:.06em}
 .crown{color:var(--gold)}
+.tot{color:var(--muted);font-weight:400}
 .fl{display:inline-block;vertical-align:-3px;border-radius:3px;box-shadow:0 0 0 1px var(--line2)}
 .flag{flex-direction:column;gap:3px}
 .flag em{font:700 9px var(--mono);font-style:normal;color:var(--muted);letter-spacing:.06em}
@@ -187,7 +188,7 @@ h1 span{color:var(--gold)}
 <div id="rang"></div>
 </section>
 
-<p class="hint" style="margin-top:26px">S = Sieg · N = Niederlage · U = Unentschieden · O = ohne Wertung. „K.-o.-Siege“ zählen K. o., technischen K. o. und Aufgabe. Aufgeführt sind die Weltmeister von WBA, WBC und IBF seit Ali, die WBO ab 1999 (in Auswahl) – ohne Interims- und Nebentitel. Bilanzen ohne Gewähr; bei aktiven Boxern Stand Dezember 2026.</p>
+<p class="hint" style="margin-top:26px">♛ = unumstrittener Weltmeister · ✝ = verstorben (mit Todesjahr) · S = Sieg · N = Niederlage · U = Unentschieden · O = ohne Wertung. „K.-o.-Siege“ zählen K. o., technischen K. o. und Aufgabe. Aufgeführt sind die Weltmeister von WBA, WBC und IBF seit Ali, die WBO ab 1999 (in Auswahl) – ohne Interims- und Nebentitel. Bilanzen ohne Gewähr; bei aktiven Boxern Stand Dezember 2026.</p>
 </div>
 
 <div class="ov hid" id="ov"><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
@@ -329,7 +330,7 @@ function liste(){
   });
   $('count').textContent=out.length+' Boxer';
   $('list').innerHTML=out.map(function(b){
-    return '<button class="card" data-go="'+b.i+'"><span class="flag">'+fl(b.f,28)+'<em>'+b.f+'</em></span><span class="mid"><b>'+esc(b.n)+(b.u?' <span class="crown" title="unumstritten">♛</span>':'')+'</b><span>'+esc(b.r)+' · '+b.t.join(' ')+'</span></span><span class="rec">'+rec(b)+(b.k!=null?'<small>'+b.k+' K.O.</small>':'')+'</span></button>';
+    return '<button class="card" data-go="'+b.i+'"><span class="flag">'+fl(b.f,28)+'<em>'+b.f+'</em></span><span class="mid"><b>'+esc(b.n)+(b.u?' <span class="crown" title="unumstritten">♛</span>':'')+(BIO[b.i]&&BIO[b.i][2]?' <span class="tot" title="verstorben">✝</span>':'')+'</b><span>'+(BIO[b.i]&&BIO[b.i][2]?'✝ '+BIO[b.i][2].slice(6)+' · ':'')+esc(b.r)+' · '+b.t.join(' ')+'</span></span><span class="rec">'+rec(b)+(b.k!=null?'<small>'+b.k+' K.O.</small>':'')+'</span></button>';
   }).join('')||'<p class="hint">Nichts gefunden.</p>';
 }
 
