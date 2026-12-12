@@ -182,8 +182,8 @@ h1 span{color:var(--gold)}
 .rk em{font:800 16px var(--mono);font-style:normal;color:var(--c)}
 </style>
 <div class="sec"><h2>Rangliste</h2><span class="lab">Antippen öffnet den Boxer</span></div>
-<div class="chips" id="rchips" style="margin-bottom:12px">
-  <button data-r="k" class="on">K.-o.-Siege</button><button data-r="q">K.-o.-Quote</button><button data-r="w">Siege</button><button data-r="t">WM-Kämpfe</button><button data-r="p">Punktsiege</button>
+<div class="chips" id="rchips" style="margin-bottom:12px;flex-wrap:wrap;overflow:visible">
+  <button data-r="k" class="on">K.-o.-Siege</button><button data-r="q">K.-o.-Quote</button><button data-r="w">Siege</button><button data-r="s">WM-Siege</button><button data-r="x">WM-K.o.</button><button data-r="t">WM-Kämpfe</button><button data-r="p">Punktsiege</button>
 </div>
 <div id="rang"></div>
 </section>
@@ -362,8 +362,8 @@ function detail(b){
 
 var rsort='k';
 function rang(){
-  var val={k:function(b){return b.k},q:function(b){return b.k==null?null:Math.round(b.k/(b.w+b.l+b.d)*100)},w:function(b){return b.w},t:function(b){return b.q.length},p:function(b){return b.k==null?null:b.w-b.k}}[rsort];
-  var col={k:'gold',q:'orange',w:'green',t:'purple',p:'blue'}[rsort];
+  var val={k:function(b){return b.k},q:function(b){return b.k==null?null:Math.round(b.k/(b.w+b.l+b.d)*100)},w:function(b){return b.w},t:function(b){return b.q.length},s:function(b){return b.q.filter(function(f){return f[2]==='S'}).length},x:function(b){return b.q.filter(function(f){return f[2]==='S'&&ko(f[3])}).length},p:function(b){return b.k==null?null:b.w-b.k}}[rsort];
+  var col={k:'gold',q:'orange',w:'green',t:'purple',p:'blue',s:'green',x:'gold'}[rsort];
   var a=B.filter(function(b){return val(b)!=null}).sort(function(x,y){return val(y)-val(x)||x.n.localeCompare(y.n)});
   var max=val(a[0])||1;
   $('rang').innerHTML=a.map(function(b,i){
