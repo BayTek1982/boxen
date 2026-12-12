@@ -159,6 +159,11 @@ h1 span{color:var(--gold)}
 .fight .op button{all:unset;cursor:pointer;border-bottom:1px dashed var(--line2)}
 .fight .me{font:700 11.5px var(--mono);color:var(--soft);text-align:right;max-width:112px}
 .hint{color:var(--muted);font-size:12.5px;margin:8px 0 0}
+.bio{display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 14px;margin:10px 0 0}
+.bio dt{font:700 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:2px}
+.bio dd{margin:0;font-weight:600}
+.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}
+.lk{display:grid;place-items:center;min-height:44px;padding:0 8px;border-radius:10px;border:1px solid var(--blue);color:var(--blue);background:var(--panel);font:800 12.5px var(--mono);text-decoration:none;text-align:center}
 </style>
 <button class="btn" id="zur">‹ Alle Champions</button>
 <div id="detail"></div>
@@ -218,6 +223,36 @@ function info(k){var x=INFO[k];if(!x)return;
   if(x.d)h+='<dl>'+x.d.map(function(r){return '<dt>'+esc(r[0])+'</dt><dd>'+esc(r[1])+'</dd>'}).join('')+'</dl>';
   $('sheet').innerHTML=h+'<button class="btn" id="zu">Schließen</button>';$('ov').classList.remove('hid');$('zu').focus()}
 function infoZu(){$('ov').classList.add('hid')}
+var BIO={
+ali:['17.01.1942','Louisville, Kentucky','03.06.2016'],frazier:['12.01.1944','Beaufort, South Carolina','07.11.2011'],foreman:['10.01.1949','Marshall, Texas','21.03.2025'],
+lspinks:['11.07.1953','St. Louis, Missouri','05.02.2021'],norton:['09.08.1943','Jacksonville, Illinois','18.09.2013'],holmes:['03.11.1949','Cuthbert, Georgia'],
+tate:['29.01.1955','Marion, Arkansas','09.04.1998','John Tate (Boxer)'],weaver:['13.06.1951','Gatesville, Texas','','Mike Weaver (Boxer)'],dokes:['10.08.1958','Akron, Ohio','11.08.2012'],
+coetzee:['08.04.1955','Boksburg, Südafrika','12.01.2023'],witherspoon:['27.12.1957','Philadelphia, Pennsylvania'],thomas:['10.02.1958','Pontiac, Michigan'],
+page:['25.10.1958','Louisville, Kentucky','27.04.2009','Greg Page (Boxer)'],tubbs:['15.02.1958','Cincinnati, Ohio'],mspinks:['13.07.1956','St. Louis, Missouri'],
+berbick:['01.08.1954','Port Antonio, Jamaika','28.10.2006'],smith:['03.04.1953','Magnolia, North Carolina','','James Smith (Boxer)'],tucker:['27.12.1958','Grand Rapids, Michigan','','Tony Tucker'],
+tyson:['30.06.1966','New York (Brooklyn)'],douglas:['07.04.1960','Columbus, Ohio','','James Douglas (Boxer)'],holyfield:['19.10.1962','Atmore, Alabama'],
+bowe:['10.08.1967','New York (Brooklyn)'],lewis:['02.09.1965','London'],moorer:['12.11.1967','New York (Brooklyn)'],mccall:['21.04.1965','Chicago, Illinois'],
+bruno:['16.11.1961','London'],seldon:['30.01.1967','Atlantic City, New Jersey'],rahman:['07.11.1972','Baltimore, Maryland'],ruiz:['04.01.1972','Methuen, Massachusetts','','John Ruiz'],
+jones:['16.01.1969','Pensacola, Florida','','Roy Jones junior'],byrd:['15.08.1970','Flint, Michigan'],vitali:['19.07.1971','Belowodskoje, Kirgisistan (damals Sowjetunion)'],
+wladimir:['25.03.1976','Semipalatinsk, Kasachstan (damals Sowjetunion)'],sanders:['07.01.1966','Pretoria, Südafrika','23.09.2012'],brewster:['05.06.1973','Indianapolis, Indiana'],
+briggs:['04.12.1971','New York (Brooklyn)'],ibragimow:['08.03.1975','Dagestan, Russland'],walujew:['21.08.1973','Leningrad (heute Sankt Petersburg)'],
+tschagajew:['19.10.1978','Andijon, Usbekistan','','Ruslan Chagaev'],maskajew:['02.03.1969','Kasachstan (damals Sowjetunion)','','Oleg Maskajew'],peter:['06.09.1980','Akwa Ibom, Nigeria'],
+haye:['13.10.1980','London'],powetkin:['02.09.1979','Kursk, Russland'],stiverne:['01.11.1978','Plaine-du-Nord, Haiti'],wilder:['22.10.1985','Tuscaloosa, Alabama'],
+fury:['12.08.1988','Manchester'],martin:['24.04.1986','St. Louis, Missouri','','Charles Martin (Boxer)'],joshua:['15.10.1989','Watford, England'],
+parker:['09.01.1992','Auckland, Neuseeland','','Joseph Parker (Boxer)'],ruizjr:['11.09.1989','Imperial, Kalifornien'],usyk:['17.01.1987','Simferopol, Krim'],
+dubois:['06.09.1997','London','','Daniel Dubois (Boxer)'],wardley:['12.12.1994','Ipswich, England'],kabayel:['23.09.1992','Leverkusen'],
+hrgovic:['04.06.1992','Zagreb, Kroatien'],gassiev:['12.10.1993','Wladikawkas, Russland']
+};
+function tag(t){var a=t.split('.');return new Date(+a[2],a[1]-1,+a[0])}
+function jahre(von,bis){var j=bis.getFullYear()-von.getFullYear();if(bis.getMonth()<von.getMonth()||(bis.getMonth()===von.getMonth()&&bis.getDate()<von.getDate()))j--;return j}
+function steck(b){var x=BIO[b.i];if(!x)return '';
+  var geb=tag(x[0]),h='<div class="box"><div class="lab">Steckbrief</div><dl class="bio"><dt>Geboren</dt><dd>'+x[0]+'</dd><dt>Geburtsort</dt><dd>'+esc(x[1])+'</dd>';
+  if(x[2])h+='<dt>Gestorben</dt><dd>'+x[2]+' · mit '+jahre(geb,tag(x[2]))+' Jahren</dd>';
+  else h+='<dt>Alter</dt><dd>'+jahre(geb,new Date())+' Jahre</dd>';
+  h+='<dt>Land</dt><dd>'+fl(b.f,20)+' '+esc(LAND[b.f])+'</dd><dt>Erster Titel</dt><dd>'+b.y+' · mit '+(b.y-geb.getFullYear())+' oder '+(b.y-geb.getFullYear()-1)+' Jahren</dd></dl>';
+  var w=encodeURIComponent(x[3]||b.n.replace(/[„“]/g,'"')),bild=encodeURIComponent(b.n.replace(/„[^“]*“ /,'')+' boxer');
+  h+='<div class="links"><a class="lk" target="_blank" rel="noopener" href="https://de.wikipedia.org/w/index.php?search='+w+'">Wikipedia öffnen ›</a><a class="lk" target="_blank" rel="noopener" href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search='+bild+'">Bilder ansehen ›</a></div><p class="hint">Die Links öffnen Wikipedia und die freie Bildersammlung Wikimedia Commons.</p></div>';
+  return h}
 var B=[
 {i:'ali',n:'Muhammad Ali',f:'US',b:'1942–2016',y:1964,r:'1964–67 · 1974–78 · 1978–79',t:['WBA','WBC'],u:1,w:56,l:5,d:0,k:37,x:'„The Greatest“. Dreimal Weltmeister. 1967 wurde ihm der Titel aberkannt, weil er den Wehrdienst verweigerte – erst 1974 holte er ihn in Kinshasa gegen Foreman zurück.',q:[[1964,'Sonny Liston','S','Aufgabe n. 6'],[1965,'Sonny Liston','S','K.o. 1'],[1965,'Floyd Patterson','S','T.K.o. 12'],[1966,'George Chuvalo','S','Punkte'],[1966,'Henry Cooper','S','T.K.o. 6'],[1966,'Brian London','S','K.o. 3'],[1966,'Karl Mildenberger','S','T.K.o. 12'],[1966,'Cleveland Williams','S','T.K.o. 3'],[1967,'Ernie Terrell','S','Punkte'],[1967,'Zora Folley','S','K.o. 7'],[1971,'Joe Frazier','N','Punkte'],[1974,'George Foreman','S','K.o. 8'],[1975,'Chuck Wepner','S','T.K.o. 15'],[1975,'Ron Lyle','S','T.K.o. 11'],[1975,'Joe Bugner','S','Punkte'],[1975,'Joe Frazier','S','Aufgabe n. 14'],[1976,'Jean-Pierre Coopman','S','K.o. 5'],[1976,'Jimmy Young','S','Punkte'],[1976,'Richard Dunn','S','T.K.o. 5'],[1976,'Ken Norton','S','Punkte'],[1977,'Alfredo Evangelista','S','Punkte'],[1977,'Earnie Shavers','S','Punkte'],[1978,'Leon Spinks','N','Punkte'],[1978,'Leon Spinks','S','Punkte'],[1980,'Larry Holmes','N','Aufgabe n. 10']]},
 {i:'frazier',n:'Joe Frazier',f:'US',b:'1944–2011',y:1968,r:'1968–1973',t:['WBA','WBC'],u:1,w:32,l:4,d:1,k:27,x:'„Smokin’ Joe“. Schlug Ali 1971 im „Kampf des Jahrhunderts“ nach Punkten. Verlor nur gegen Ali und Foreman.',q:[[1968,'Buster Mathis','S','T.K.o. 11'],[1968,'Manuel Ramos','S','T.K.o. 2'],[1968,'Oscar Bonavena','S','Punkte'],[1969,'Dave Zyglewicz','S','K.o. 1'],[1969,'Jerry Quarry','S','T.K.o. 7'],[1970,'Jimmy Ellis','S','Aufgabe n. 4'],[1970,'Bob Foster','S','K.o. 2'],[1971,'Muhammad Ali','S','Punkte'],[1972,'Terry Daniels','S','T.K.o. 4'],[1972,'Ron Stander','S','Aufgabe n. 4'],[1973,'George Foreman','N','T.K.o. 2'],[1975,'Muhammad Ali','N','Aufgabe n. 14']]},
@@ -303,6 +338,7 @@ function detail(b){
   b.q.forEach(function(f){if(f[2]==='S'){tw++;if(ko(f[3]))tk++}else if(f[2]==='N')tn++;else if(f[2]==='U')tu++});
   var h='<div class="hero"><div class="lab">'+fl(b.f,22)+' &nbsp;'+esc(LAND[b.f])+' · '+esc(b.b)+' · Weltmeister '+esc(b.r)+'</div><h2>'+esc(b.n)+'</h2>';
   h+='<div class="pills">'+b.t.map(function(t){return '<button class="pill" data-info="'+t+'" style="--c:var(--gold)">ⓘ '+t+'</button>'}).join('')+(b.u?'<button class="pill" data-info="UNUM" style="--c:var(--purple)">ⓘ ♛ UNUMSTRITTEN</button>':'')+(b.now?'<span class="pill" style="--c:var(--green)">AKTUELLER WELTMEISTER</span>':'')+'</div><p>'+esc(b.x)+'</p></div>';
+  h+=steck(b);
   if(b.w!=null){
     var n=b.w+b.l+b.d,p=b.k!=null?b.w-b.k:null;
     h+='<div class="stats"><div class="st"><b>'+n+'</b><span>Kämpfe</span></div><div class="st" style="--c:var(--green)"><b>'+b.w+'</b><span>Siege</span></div><div class="st" style="--c:var(--red)"><b>'+b.l+'</b><span>Niederlagen</span></div>';
