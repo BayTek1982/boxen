@@ -91,6 +91,23 @@ h1 span{color:var(--gold)}
 <div class="news"><b>11.12.2026 · CARDIFF</b>Anthony Joshua hat Tyson Fury nach Punkten besiegt (Mehrheitsentscheidung: 116:112, 116:112, 114:114) und ist neuer WBA-Superchampion – sein dritter WM-Titel. Im Vorkampf verlor Ex-Weltmeister Deontay Wilder durch K. o. in Runde 3 gegen Martin Bakole. Oleksandr Usyk gilt weiter als linearer Champion.</div>
 
 <style>
+.aktiv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(min-width:700px){.aktiv{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1100px){.aktiv{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ak{position:relative;display:flex;flex-direction:column;gap:3px;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:14px;padding:10px 12px;text-align:left;cursor:pointer;min-width:0;transition:border-color .15s,transform .15s}
+.ak:hover,.ak:active{border-color:var(--c);transform:translateY(-2px)}
+.ak small{font:700 10.5px/1.3 var(--mono);letter-spacing:.08em;color:var(--c);text-transform:uppercase}
+.ak b{font-size:14.5px;line-height:1.25;overflow-wrap:anywhere}
+.ak .r{font:800 14px var(--mono)}
+.ak .r i{font-style:normal;color:var(--red);font-size:11px;margin-left:6px}
+.ak em{font-style:normal;color:var(--muted);font-size:12px;line-height:1.35}
+.dot{font-style:normal;color:var(--green)}
+</style>
+<div class="sec"><h2>Noch aktiv</h2><span class="lab" id="akcount"></span></div>
+<div class="aktiv" id="aktiv"></div>
+<p class="hint" style="margin:8px 0 24px">Ehemalige und aktuelle Weltmeister, die 2025 oder 2026 noch gekämpft haben. Antippen öffnet das Profil.</p>
+
+<style>
 .tools{display:flex;flex-direction:column;gap:8px;margin-bottom:12px}
 .tools input{width:100%;min-height:42px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:0 12px;outline:none}
 .tools input:focus{border-color:var(--gold)}
@@ -129,7 +146,7 @@ h1 span{color:var(--gold)}
 <div class="tools">
   <input id="q" type="search" placeholder="Boxer oder Gegner suchen …" autocomplete="off">
   <div class="chips" id="chips">
-    <button data-e="0" class="on">Alle</button><button data-e="u">♛ Unumstritten</button><button data-e="1960">60er/70er</button><button data-e="1980">80er</button><button data-e="1990">90er</button><button data-e="2000">2000er</button><button data-e="2010">2010er</button><button data-e="2020">2020er</button>
+    <button data-e="0" class="on">Alle</button><button data-e="u">♛ Unumstritten</button><button data-e="a">● Aktiv</button><button data-e="1960">60er/70er</button><button data-e="1980">80er</button><button data-e="1990">90er</button><button data-e="2000">2000er</button><button data-e="2010">2010er</button><button data-e="2020">2020er</button>
   </div>
 </div>
 <div class="list" id="list"></div>
@@ -202,7 +219,7 @@ h1 span{color:var(--gold)}
 <div id="rang"></div>
 </section>
 
-<p class="hint" style="margin-top:26px">♛ = unumstrittener Weltmeister · ✝ = verstorben (mit Todesjahr) · S = Sieg · N = Niederlage · U = Unentschieden · O = ohne Wertung. „K.-o.-Siege“ zählen K. o., technischen K. o. und Aufgabe. Aufgeführt sind die Weltmeister von WBA, WBC und IBF seit Ali, die WBO ab 1999 (in Auswahl) – ohne Interims- und Nebentitel. Bilanzen ohne Gewähr; bei aktiven Boxern Stand 12.12.2026.</p>
+<p class="hint" style="margin-top:26px">♛ = unumstrittener Weltmeister · ● = noch aktiv · ✝ = verstorben (mit Todesjahr) · S = Sieg · N = Niederlage · U = Unentschieden · O = ohne Wertung. „K.-o.-Siege“ zählen K. o., technischen K. o. und Aufgabe. Aufgeführt sind die Weltmeister von WBA, WBC und IBF seit Ali, die WBO ab 1999 (in Auswahl) – ohne Interims- und Nebentitel. Bilanzen ohne Gewähr; bei aktiven Boxern Stand 12.12.2026.</p>
 </div>
 
 <div class="ov hid" id="ov"><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
@@ -317,8 +334,8 @@ var B=[
 {i:'fury',n:'Tyson Fury',f:'GB',b:'*1988',y:2015,r:'2015–16 · 2020–2024',t:['WBA','IBF','WBO','WBC'],w:36,l:3,d:1,k:25,x:'„The Gypsy King“. Entthronte Wladimir Klitschko 2015 in Düsseldorf. Verlor zweimal gegen Usyk und am 11.12.2026 in Cardiff nach Punkten gegen Joshua.',q:[[2015,'Wladimir Klitschko','S','Punkte'],[2018,'Deontay Wilder','U','Unentschieden'],[2020,'Deontay Wilder','S','T.K.o. 7'],[2021,'Deontay Wilder','S','K.o. 11'],[2022,'Dillian Whyte','S','T.K.o. 6'],[2022,'Dereck Chisora','S','T.K.o. 10'],[2024,'Oleksandr Usyk','N','Punkte'],[2024,'Oleksandr Usyk','N','Punkte'],[2026,'Anthony Joshua','N','Punkte']]},
 {i:'martin',n:'Charles Martin',f:'US',b:'*1986',y:2016,r:'2016',t:['IBF'],x:'Nur 85 Tage Weltmeister – eine der kürzesten Regentschaften. Gewann den Titel, weil sich sein Gegner am Knie verletzte.',q:[[2016,'Wjatscheslaw Glaskow','S','T.K.o. 3'],[2016,'Anthony Joshua','N','K.o. 2']]},
 {i:'joshua',n:'Anthony Joshua',f:'GB',b:'*1989',y:2016,r:'2016–19 · 2019–21 · seit Dez. 2026',t:['IBF','WBA','WBO'],now:1,w:31,l:4,d:0,k:27,x:'Olympiasieger 2012. Beendete 2017 vor 90.000 Fans in Wembley die Karriere von Wladimir Klitschko. Schlug am 11.12.2026 in Cardiff Tyson Fury nach Punkten und ist damit zum dritten Mal Weltmeister.',q:[[2016,'Charles Martin','S','K.o. 2'],[2016,'Dominic Breazeale','S','T.K.o. 7'],[2016,'Eric Molina','S','T.K.o. 3'],[2017,'Wladimir Klitschko','S','T.K.o. 11'],[2017,'Carlos Takam','S','T.K.o. 10'],[2018,'Joseph Parker','S','Punkte'],[2018,'Alexander Powetkin','S','T.K.o. 7'],[2019,'Andy Ruiz Jr.','N','T.K.o. 7'],[2019,'Andy Ruiz Jr.','S','Punkte'],[2020,'Kubrat Pulew','S','K.o. 9'],[2021,'Oleksandr Usyk','N','Punkte'],[2022,'Oleksandr Usyk','N','Punkte'],[2024,'Daniel Dubois','N','K.o. 5'],[2026,'Tyson Fury','S','Punkte']]},
-{i:'parker',n:'Joseph Parker',f:'NZ',b:'*1992',y:2016,r:'2016–2018',t:['WBO'],w:36,l:4,d:0,k:24,x:'Erster Schwergewichts-Weltmeister aus Neuseeland. Fordert am 30. Januar 2027 Dubois heraus. Bilanz Stand Ende 2025.',q:[[2016,'Andy Ruiz Jr.','S','Punkte'],[2017,'Razvan Cojanu','S','Punkte'],[2017,'Hughie Fury','S','Punkte'],[2018,'Anthony Joshua','N','Punkte']]},
-{i:'ruizjr',n:'Andy Ruiz Jr.',f:'US',b:'*1989',y:2019,r:'2019',t:['WBA','IBF','WBO'],w:35,l:2,d:1,k:22,x:'In Kalifornien geboren, boxt für Mexiko. Sprang kurzfristig ein und schlug Joshua in New York sensationell – erster Weltmeister mexikanischer Herkunft.',q:[[2016,'Joseph Parker','N','Punkte'],[2019,'Anthony Joshua','S','T.K.o. 7'],[2019,'Anthony Joshua','N','Punkte']]},
+{i:'parker',n:'Joseph Parker',f:'NZ',b:'*1992',y:2016,r:'2016–2018',t:['WBO'],w:36,l:4,d:0,k:24,x:'Erster Schwergewichts-Weltmeister aus Neuseeland. Fordert am 30. Januar 2027 Dubois heraus.',q:[[2016,'Andy Ruiz Jr.','S','Punkte'],[2017,'Razvan Cojanu','S','Punkte'],[2017,'Hughie Fury','S','Punkte'],[2018,'Anthony Joshua','N','Punkte']]},
+{i:'ruizjr',n:'Andy Ruiz Jr.',f:'US',b:'*1989',y:2019,r:'2019',t:['WBA','IBF','WBO'],w:35,l:3,d:1,k:22,x:'In Kalifornien geboren, boxt für Mexiko. Sprang kurzfristig ein und schlug Joshua in New York sensationell – erster Weltmeister mexikanischer Herkunft. Verlor im September 2026 sein Comeback gegen Damian Knyba nach Punkten.',q:[[2016,'Joseph Parker','N','Punkte'],[2019,'Anthony Joshua','S','T.K.o. 7'],[2019,'Anthony Joshua','N','Punkte']]},
 {i:'usyk',n:'Oleksandr Usyk',f:'UA',b:'*1987',y:2021,r:'2021–2026',t:['WBA','IBF','WBO','WBC'],u:1,w:25,l:0,d:0,k:16,x:'Ungeschlagen. 2024 erster unumstrittener Weltmeister seit Lennox Lewis, 2025 zum zweiten Mal. Legte im Juni 2026 alle Gürtel freiwillig nieder.',q:[[2021,'Anthony Joshua','S','Punkte'],[2022,'Anthony Joshua','S','Punkte'],[2023,'Daniel Dubois','S','K.o. 9'],[2024,'Tyson Fury','S','Punkte'],[2024,'Tyson Fury','S','Punkte'],[2025,'Daniel Dubois','S','K.o. 5'],[2026,'Rico Verhoeven','S','T.K.o. 11']]},
 {i:'dubois',n:'Daniel Dubois',f:'GB',b:'*1997',y:2024,r:'2024–25 · seit Mai 2026',t:['IBF','WBO'],now:1,w:24,l:3,d:0,k:23,x:'„Dynamite“. Zweimal Weltmeister. Stand gegen Wardley zweimal am Boden und gewann trotzdem. Nächster Gegner: Joseph Parker am 30. Januar 2027.',q:[[2023,'Oleksandr Usyk','N','K.o. 9'],[2024,'Anthony Joshua','S','K.o. 5'],[2025,'Oleksandr Usyk','N','K.o. 5'],[2026,'Fabio Wardley','S','T.K.o. 11'],[2026,'Fabio Wardley','S','T.K.o. 2']]},
 {i:'wardley',n:'Fabio Wardley',f:'GB',b:'*1994',y:2025,r:'2025–2026',t:['WBO'],w:20,l:2,d:1,k:19,x:'Hatte nie einen Amateurkampf. Wurde Ende 2025 zum WBO-Weltmeister ernannt, nachdem Usyk den Gürtel abgab.',q:[[2026,'Daniel Dubois','N','T.K.o. 11'],[2026,'Daniel Dubois','N','T.K.o. 2']]},
@@ -327,6 +344,9 @@ var B=[
 {i:'gassiev',n:'Murat Gassijew',f:'RU',b:'*1993',y:2026,r:'2026',t:['WBA'],w:34,l:2,d:0,k:27,x:'Früherer Cruisergewichts-Weltmeister. Wurde nach Usyks Verzicht im Juni 2026 zum WBA-Weltmeister hochgestuft. Im Herbst vergab die WBA den höheren „Super“-Titel an den Sieger von Fury gegen Joshua – Gassijew hält seitdem den regulären Titel.',q:[[2026,'Peter Kadiru','S','T.K.o. 6']]}
 ];
 B.sort(function(a,b){return a.y-b.y});
+/* Noch aktiv (Stand 15.12.2026): Wert = aktueller Gürtel, leer = Ex-Weltmeister */
+var AKTIV={joshua:'WBA Super',kabayel:'WBC',hrgovic:'IBF',dubois:'WBO',gassiev:'WBA regulär',usyk:'Linearer Champion',fury:'',wilder:'',wardley:'',parker:'',ruizjr:'',martin:''};
+B.forEach(function(b){if(b.i in AKTIV){b.akt=1;b.gurt=AKTIV[b.i]}});
 var byName={};B.forEach(function(b){byName[b.n]=b});
 var $=function(id){return document.getElementById(id)};
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
@@ -337,14 +357,15 @@ var era='0',such='';
 function liste(){
   var s=such.toLowerCase(),out=B.filter(function(b){
     if(era==='u'&&!b.u)return false;
-    if(era!=='0'&&era!=='u'){var e=+era;if(e===1960){if(b.y>=1980)return false}else if(b.y<e||b.y>=e+10)return false}
+    if(era==='a'&&!b.akt)return false;
+    if(era!=='0'&&era!=='u'&&era!=='a'){var e=+era;if(e===1960){if(b.y>=1980)return false}else if(b.y<e||b.y>=e+10)return false}
     if(!s)return true;
     if(b.n.toLowerCase().indexOf(s)>=0)return true;
     return b.q.some(function(f){return f[1].toLowerCase().indexOf(s)>=0});
   });
   $('count').textContent=out.length+' Boxer';
   $('list').innerHTML=out.map(function(b){
-    return '<button class="card" data-go="'+b.i+'"><span class="flag">'+fl(b.f,28)+'<em>'+b.f+'</em></span><span class="mid"><b>'+esc(b.n)+(b.u?' <span class="crown" title="unumstritten">♛</span>':'')+'</b><span>'+(BIO[b.i]&&BIO[b.i][2]?'✝ '+BIO[b.i][2].slice(6)+' · ':'')+esc(b.r)+' · '+b.t.join(' ')+'</span></span><span class="rec">'+rec(b)+(b.k!=null?'<small>'+b.k+' K.O.</small>':'')+'</span></button>';
+    return '<button class="card" data-go="'+b.i+'"><span class="flag">'+fl(b.f,28)+'<em>'+b.f+'</em></span><span class="mid"><b>'+esc(b.n)+(b.u?' <span class="crown" title="unumstritten">♛</span>':'')+'</b><span>'+(b.akt?'<i class="dot">●</i> ':'')+(BIO[b.i]&&BIO[b.i][2]?'✝ '+BIO[b.i][2].slice(6)+' · ':'')+esc(b.r)+' · '+b.t.join(' ')+'</span></span><span class="rec">'+rec(b)+(b.k!=null?'<small>'+b.k+' K.O.</small>':'')+'</span></button>';
   }).join('')||'<p class="hint">Nichts gefunden.</p>';
 }
 
@@ -352,7 +373,7 @@ function detail(b){
   var tw=0,tk=0,tn=0,tu=0;
   b.q.forEach(function(f){if(f[2]==='S'){tw++;if(ko(f[3]))tk++}else if(f[2]==='N')tn++;else if(f[2]==='U')tu++});
   var h='<div class="hero"><div class="lab">'+fl(b.f,22)+' &nbsp;'+esc(LAND[b.f])+' · '+esc(b.b)+' · Weltmeister '+esc(b.r)+'</div><h2>'+esc(b.n)+'</h2>';
-  h+='<div class="pills">'+b.t.map(function(t){return '<button class="pill" data-info="'+t+'" style="--c:var(--gold)">ⓘ '+t+'</button>'}).join('')+(b.u?'<button class="pill" data-info="UNUM" style="--c:var(--purple)">ⓘ ♛ UNUMSTRITTEN</button>':'')+(b.now?'<span class="pill" style="--c:var(--green)">AKTUELLER WELTMEISTER</span>':'')+'</div><p>'+esc(b.x)+'</p></div>';
+  h+='<div class="pills">'+b.t.map(function(t){return '<button class="pill" data-info="'+t+'" style="--c:var(--gold)">ⓘ '+t+'</button>'}).join('')+(b.u?'<button class="pill" data-info="UNUM" style="--c:var(--purple)">ⓘ ♛ UNUMSTRITTEN</button>':'')+(b.now?'<span class="pill" style="--c:var(--green)">AKTUELLER WELTMEISTER</span>':'')+(b.akt&&!b.now?'<span class="pill" style="--c:var(--blue)">NOCH AKTIV</span>':'')+'</div><p>'+esc(b.x)+'</p></div>';
   h+=steck(b);
   if(b.w!=null){
     var n=b.w+b.l+b.d,p=b.k!=null?b.w-b.k:null;
@@ -447,7 +468,18 @@ function termine(){
     return '<div class="term" style="--c:var(--'+c+')"><span class="wann">'+esc(wann)+rest+'</span><span class="stat">'+t[6]+'</span><b>'+nm(t[2])+' – '+nm(t[3])+'</b><small>'+esc(t[4])+' · '+esc(t[5])+'<br>'+esc(t[7])+'</small></div>';
   }).join('');
 }
-liste();termine();zeige();
+function aktiv(){
+  var rang=function(b){return b.now?0:b.gurt?1:2};
+  var a=B.filter(function(b){return b.akt}).sort(function(x,y){return rang(x)-rang(y)||y.y-x.y});
+  $('akcount').textContent=a.length+' Boxer';
+  $('aktiv').innerHTML=a.map(function(b){
+    var c=b.now?'gold':b.gurt?'purple':'blue',lbl=b.gurt?(b.now?'Weltmeister ':'')+b.gurt:'Ex-Weltmeister',nx='';
+    TERMINE.forEach(function(t){if(nx||t[6]==='IM GESPRÄCH')return;var g=t[2]===b.n?t[3]:t[3]===b.n?t[2]:'';
+      if(g){var w=t[0]?t[0].split('-').reverse().join('.'):t[1];nx='Nächster Kampf: '+w+' gegen '+g}});
+    return '<button class="ak" data-go="'+b.i+'" style="--c:var(--'+c+')"><small>'+esc(lbl)+'</small><b>'+fl(b.f,20)+' '+esc(b.n)+'</b><span class="r">'+rec(b)+(b.k!=null?'<i>'+b.k+' K.O.</i>':'')+'</span>'+(nx?'<em>'+esc(nx)+'</em>':'')+'</button>';
+  }).join('');
+}
+liste();termine();aktiv();zeige();
 </script>
 </body>
 </html>
