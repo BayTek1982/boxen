@@ -7,13 +7,13 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:title" content="Bayazit Box-Chronik – Schwergewicht">
-<meta property="og:description" content="Alle Schwergewichts-Weltmeister im Boxen von Muhammad Ali bis heute – Bilanz, K.-o.-Siege und jeder WM-Kampf.">
+<meta property="og:description" content="Alle Schwergewichts-Weltmeister im Boxen von Muhammad Ali bis heute – Bilanz, WM-Kämpfe, Vergleich, Zeitleiste und Quiz.">
 <meta property="og:url" content="https://boxen.kompassapps.de/">
 <meta property="og:image" content="https://boxen.kompassapps.de/vorschau.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="Alle Schwergewichts-Weltmeister im Boxen von Muhammad Ali bis heute – Bilanz, K.-o.-Siege und jeder WM-Kampf.">
+<meta name="description" content="Alle Schwergewichts-Weltmeister im Boxen von Muhammad Ali bis heute – Bilanz, WM-Kämpfe, Vergleich, Zeitleiste und Quiz.">
 <meta name="theme-color" content="#05080d">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/boxen-180.png">
@@ -37,16 +37,9 @@ button,input{font:inherit;color:inherit}
 .wrap{max-width:860px;margin:0 auto;padding:14px 14px 40px}
 .lab{font:700 11px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .hid{display:none!important}
-/* PC-Ansicht: ab 1100 px Breite alles größer und breiter */
-@media (min-width:1100px){.wrap{max-width:1120px;zoom:1.25;padding-top:22px}.ov{zoom:1.25}.list{grid-template-columns:repeat(3,minmax(0,1fr))!important}.stats{grid-template-columns:repeat(6,minmax(0,1fr))!important}}
-@media (min-width:1700px){.wrap{zoom:1.4}.ov{zoom:1.4}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-</head>
-<body>
-<div class="wrap">
 
-<style>
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
 .top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:14px}
 .back{font:700 12px var(--mono);color:var(--soft);text-decoration:none;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:8px 12px}
 .themes{display:flex;flex-wrap:wrap;gap:2px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:3px;margin-left:auto}
@@ -58,24 +51,7 @@ h1 span{color:var(--gold)}
 .tabs{display:flex;gap:8px;margin:0 0 18px}
 .tabs button{flex:1;min-height:42px;border:1px solid var(--line);background:var(--panel);border-radius:10px;font:800 12.5px var(--mono);letter-spacing:.08em;color:var(--soft);cursor:pointer}
 .tabs button.on{border-color:var(--gold);color:var(--gold)}
-</style>
-<div class="top">
-  <a class="back hid" id="back" href="https://start.kompassapps.de">‹ Startseite</a>
-  <div class="themes" id="themes" aria-label="Darstellung">
-    <button data-t="auto">◐ Auto</button><button data-t="light">☀ Hell</button><button data-t="dark">☾ Dunkel</button><button data-t="mitternacht">Mitternacht</button><button data-t="grau">Grau</button><button data-t="schwarz">Schwarz</button><button data-t="sepia">Sepia</button>
-  </div>
-</div>
-<div class="lab">Bayazit Box-Chronik · Schwergewicht</div>
-<h1>Die Könige <span>im Ring</span></h1>
-<p class="lead" id="lead">Alle Schwergewichts-Weltmeister von Muhammad Ali bis heute. Mit Flagge des Heimatlandes. Tippe einen Boxer an: Bilanz, K.-o.-Siege, Punktsiege und jeder WM-Kampf mit Gegner.</p>
-<div class="tabs" id="tabs">
-  <button data-v="start" class="on">CHAMPIONS</button>
-  <button data-v="rangliste">RANGLISTE</button>
-</div>
 
-<!-- ============ STARTSEITE ============ -->
-<section id="v-start">
-<style>
 .sec{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 10px}
 .sec h2{font:800 15px var(--mono);letter-spacing:.06em;margin:0;text-transform:uppercase}
 .now{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:10px}
@@ -88,18 +64,7 @@ h1 span{color:var(--gold)}
 .belt small{color:var(--muted);font-size:12.5px;margin-top:auto;padding-top:8px}
 .news{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:14px;padding:12px 14px;margin-bottom:24px;color:var(--soft);font-size:13.5px}
 .news b{color:var(--gold);font:800 11px var(--mono);letter-spacing:.14em;display:block;margin-bottom:3px}
-</style>
-<div class="sec"><h2>Aktuelle Weltmeister</h2><span class="lab">Stand 12.12.2026</span></div>
-<div class="now">
-  <button class="belt" style="--c:var(--green)" data-go="kabayel"><b>WBC</b><strong><span data-fl="DE"></span> Agit Kabayel</strong><small>28-0 · seit Juni 2026</small></button>
-  <button class="belt" style="--c:var(--blue)" data-go="hrgovic"><b>IBF</b><strong><span data-fl="HR"></span> Filip Hrgović</strong><small>22-1 · seit Aug. 2026</small></button>
-  <button class="belt" style="--c:var(--orange)" data-go="dubois"><b>WBO</b><strong><span data-fl="GB"></span> Daniel Dubois</strong><small>24-3 · seit Mai 2026</small></button>
-  <button class="belt" style="--c:var(--purple)" data-go="joshua"><b>WBA</b><strong><span data-fl="GB"></span> Anthony Joshua</strong><small>31-4 · Super-Titel seit Dez. 2026</small></button>
-</div>
-<div class="infos" id="infos"><button class="ib" data-info="WBC">WBC</button><button class="ib" data-info="WBA">WBA</button><button class="ib" data-info="IBF">IBF</button><button class="ib" data-info="WBO">WBO</button><button class="ib" data-info="UNUM">Unumstritten</button><button class="ib" data-info="LIN">Linear</button><button class="ib" data-info="KO">K.o. / T.K.o.</button><button class="ib" data-info="PKT">Punkte</button></div>
-<div class="news"><b>11.12.2026 · CARDIFF</b>Anthony Joshua hat Tyson Fury nach Punkten besiegt (Mehrheitsentscheidung: 116:112, 116:112, 114:114) und ist neuer WBA-Superchampion – sein dritter WM-Titel. Im Vorkampf verlor Ex-Weltmeister Deontay Wilder durch K. o. in Runde 3 gegen Martin Bakole. Oleksandr Usyk gilt weiter als linearer Champion.</div>
 
-<style>
 .aktiv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 @media(min-width:700px){.aktiv{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:1100px){.aktiv{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -111,12 +76,7 @@ h1 span{color:var(--gold)}
 .ak .r i{font-style:normal;color:var(--red);font-size:11px;margin-left:6px}
 .ak em{font-style:normal;color:var(--muted);font-size:12px;line-height:1.35}
 .dot{font-style:normal;color:var(--green)}
-</style>
-<div class="sec"><h2>Noch aktiv</h2><span class="lab" id="akcount"></span></div>
-<div class="aktiv" id="aktiv"></div>
-<p class="hint" style="margin:8px 0 24px">Ehemalige und aktuelle Weltmeister, die 2025 oder 2026 noch gekämpft haben. Antippen öffnet das Profil.</p>
 
-<style>
 .tools{display:flex;flex-direction:column;gap:8px;margin-bottom:12px}
 .tools input{width:100%;min-height:42px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:0 12px;outline:none}
 .tools input:focus{border-color:var(--gold)}
@@ -150,31 +110,14 @@ h1 span{color:var(--gold)}
 .sheet dt{font:700 11px var(--mono);color:var(--muted);letter-spacing:.08em;text-transform:uppercase;padding-top:2px}
 .sheet dd{margin:0}
 .sheet .btn{width:100%;margin-top:16px}
-</style>
-<div class="sec"><h2>Alle Champions</h2><span class="lab" id="count"></span></div>
-<div class="tools">
-  <input id="q" type="search" placeholder="Boxer oder Gegner suchen …" autocomplete="off">
-  <div class="chips" id="chips">
-    <button data-e="0" class="on">Alle</button><button data-e="u">♛ Unumstritten</button><button data-e="a">● Aktiv</button><button data-e="1960">60er/70er</button><button data-e="1980">80er</button><button data-e="1990">90er</button><button data-e="2000">2000er</button><button data-e="2010">2010er</button><button data-e="2020">2020er</button>
-  </div>
-</div>
-<div class="list" id="list"></div>
-<style>
+
 .term{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--c);border-radius:14px;padding:12px 14px}
 .term + .term{margin-top:8px}
 .term .wann{font:800 12px var(--mono);letter-spacing:.06em;color:var(--c);text-transform:uppercase}
 .term b{font-size:16px;line-height:1.3;grid-column:1/-1}
 .term small{color:var(--muted);font-size:12.5px;grid-column:1/-1}
 .term .stat{font:700 10.5px var(--mono);letter-spacing:.08em;border:1px solid var(--c);color:var(--c);border-radius:6px;padding:3px 6px}
-</style>
-<div class="sec" style="margin-top:26px"><h2>Nächste Kämpfe</h2><span class="lab">Stand 12.12.2026</span></div>
-<div id="termine"></div>
-<p class="hint">Fest = Termin offiziell bestätigt · Geplant = erwartet, aber noch nicht unterschrieben · Im Gespräch = nur angekündigt.</p>
-</section>
 
-<!-- ============ BOXER-DETAIL ============ -->
-<section id="v-detail" class="hid">
-<style>
 .btn{min-height:40px;padding:0 14px;border:1px solid var(--line);background:var(--panel);border-radius:10px;font:700 12.5px var(--mono);color:var(--soft);cursor:pointer}
 .hero{position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;margin:12px 0}
 .hero::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--gold)}
@@ -205,14 +148,7 @@ h1 span{color:var(--gold)}
 .bio dd{margin:0;font-weight:600}
 .links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}
 .lk{display:grid;place-items:center;min-height:44px;padding:0 8px;border-radius:10px;border:1px solid var(--blue);color:var(--blue);background:var(--panel);font:800 12.5px var(--mono);text-decoration:none;text-align:center}
-</style>
-<button class="btn" id="zur">‹ Alle Champions</button>
-<div id="detail"></div>
-</section>
 
-<!-- ============ RANGLISTE ============ -->
-<section id="v-rang" class="hid">
-<style>
 .rk{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;cursor:pointer;text-align:left;width:100%}
 .rk + .rk{margin-top:6px}
 .rk i{font:800 13px var(--mono);color:var(--muted);font-style:normal}
@@ -220,20 +156,147 @@ h1 span{color:var(--gold)}
 .rk .meter{height:5px;border-radius:9px;background:var(--panel);margin-top:5px;overflow:hidden}
 .rk .meter u{display:block;height:100%;background:var(--c)}
 .rk em{font:800 16px var(--mono);font-style:normal;color:var(--c)}
+/* ---------- Neuer Aufbau (23.12.2026) ---------- */
+[data-theme=grau]{--muted:#a3adbb;--red:#ff7a77}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.top{position:relative;flex-wrap:nowrap;min-height:44px}
+#thBtn{margin-left:auto;min-height:42px;padding:0 14px;border:1px solid var(--line);background:var(--panel);border-radius:999px;font:700 12.5px var(--mono);color:var(--gold);cursor:pointer;white-space:nowrap}
+.themes{display:none;position:absolute;right:0;top:48px;z-index:8;width:min(300px,100%);grid-template-columns:1fr 1fr;border-color:var(--line2);background:var(--surface);padding:8px;gap:6px}
+.themes.auf{display:grid}.themes button{min-height:42px}
+.back{display:inline-grid;place-items:center;min-height:42px;padding:0 14px;white-space:nowrap}
+@media(min-width:760px){#thBtn{display:none}.themes,.themes.auf{display:flex;position:static;width:auto;background:var(--panel);border-color:var(--line);padding:3px;gap:2px}.themes button{min-height:36px}}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.tabs button{min-height:44px;font-size:11.5px;letter-spacing:.03em;padding:0 4px}
+@media(min-width:640px){.tabs{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.sec .lab{white-space:nowrap}
+.sfeld{position:relative;margin-bottom:18px}
+.sfeld input{width:100%;min-height:46px;background:var(--panel);border:1px solid var(--line2);border-radius:12px;padding:0 48px 0 14px;font-size:16px;outline:none}
+.sfeld input:focus{border-color:var(--gold)}.sfeld input::-webkit-search-cancel-button{display:none}
+#leer{position:absolute;right:2px;top:2px;width:42px;height:42px;border:0;background:none;color:var(--muted);font-size:18px;cursor:pointer}
+.belt{min-height:112px}
+details.was{margin:0 0 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+details.was summary{min-height:44px;display:flex;align-items:center;gap:8px;padding:0 14px;cursor:pointer;font:700 12.5px var(--mono);color:var(--soft);list-style:none}
+details.was summary::-webkit-details-marker{display:none}
+details.was summary::after{content:"▾";margin-left:auto;color:var(--muted)}details.was[open] summary::after{content:"▴"}
+details.was .infos{padding:0 12px 12px;margin:0}.ib{min-height:42px}
+.chips{flex-wrap:wrap;overflow:visible;margin-bottom:12px}.chips button{min-height:42px}
+.flag{display:flex;align-items:center;justify-content:center}.flag .fl{display:block;vertical-align:0}
+.card .mid span{white-space:normal;overflow:visible;line-height:1.4}.card .mid .gg{color:var(--gold)}
+.card .mid b .crown{color:var(--gold);font-style:normal}
+.nurstart+.sec{margin-top:0}
+.hero .nx{color:var(--gold);font-weight:600}.vs{margin-top:14px}
+.pill{min-height:40px;display:inline-flex;align-items:center;padding:0 11px;border-radius:10px}
+.st span{hyphens:manual;font-size:9.5px;letter-spacing:.05em}
+.fight{width:100%;background:none;border:0;border-top:1px solid var(--line);text-align:left;min-height:48px;color:inherit}
+button.fight{cursor:pointer}button.fight:hover .op{color:var(--gold)}
+.fight .op i{font-style:normal;color:var(--gold)}.fight .op small{display:block;font-weight:400;font-size:11.5px;color:var(--muted)}
+.lk{text-decoration:none}.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--ongold)}.btn{min-height:44px}
+.term b{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}.term b i{font:700 11px var(--mono);color:var(--muted)}
+.nm{min-height:42px;display:inline-flex;align-items:center;gap:7px;font:700 16px var(--sans);background:none;border:0;padding:0;color:inherit}
+button.nm{cursor:pointer;text-decoration:underline dashed var(--line2);text-underline-offset:4px}
+.rk{min-height:52px}.rk .meter{display:block}.rk b{white-space:normal}
+.vwahl{display:grid;grid-template-columns:minmax(0,1fr) 46px minmax(0,1fr);gap:8px;margin-bottom:12px}
+.vwahl select{min-width:0;min-height:46px;background:var(--panel);color:var(--ink);border:1px solid var(--line2);border-radius:12px;padding:0 8px;font:600 13px var(--sans)}
+.vwahl option{background:var(--surface);color:var(--ink)}.vwahl .btn{padding:0;font-size:17px}
+.vkopf{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;margin-bottom:12px}
+.vkopf>span{font:800 16px var(--mono);color:var(--gold)}
+.vk{height:100%;display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 8px;cursor:pointer;text-align:center}
+.vk b{font-size:15.5px;line-height:1.25}.vk small{color:var(--muted);font-size:12px}
+.vr{display:grid;grid-template-columns:46px minmax(0,1fr) minmax(0,1fr) 46px;gap:4px 8px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}.vr:first-child{border:0}
+.vt{grid-column:1/-1;text-align:center;font:700 11px var(--mono);letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+.vz{font:800 15px var(--mono)}.vz:last-child{text-align:right}.vz.gut{color:var(--green)}
+.vb{height:8px;background:var(--panel);border-radius:9px;overflow:hidden;display:flex}.vb.l{justify-content:flex-end}
+.vb u{display:block;height:100%;background:var(--blue)}.vb.l u{background:var(--gold)}
+.zreg{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;gap:10px;align-items:center;margin-bottom:12px}
+.zreg .btn{padding:0;font-size:20px}.zreg .btn:disabled{opacity:.35}.zreg div{text-align:center}
+#zj{font:800 34px/1 var(--mono);color:var(--gold)}#zr{width:100%;height:32px;accent-color:var(--gold);margin:6px 0 0}
+.zg{display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--c);border-radius:14px;padding:6px 12px;margin-bottom:8px;align-items:center}
+.zg>b{font:800 14px/1.2 var(--mono);color:var(--c)}.zn{display:block;width:100%;text-align:left;background:none;border:0;padding:7px 0;color:inherit;min-height:44px}
+button.zn{cursor:pointer}.zn+.zn{border-top:1px solid var(--line)}.zn strong{display:block;font-size:15px}.zn small,.zl{color:var(--muted);font-size:12px}
+.zl{display:grid;align-items:center;min-height:40px}
+.zkopfz{display:grid;grid-template-columns:38px repeat(4,minmax(0,1fr));gap:4px;font:800 12px var(--mono);text-align:center;margin:18px 0 6px}
+#zbild{position:relative;display:grid;grid-template-columns:38px repeat(4,minmax(0,1fr));gap:4px;cursor:pointer}
+.zachse{position:relative}.zachse span{position:absolute;font:700 11px/1 var(--mono);color:var(--muted)}
+.zs{position:relative;background:var(--panel);border-radius:6px}
+.zs i{position:absolute;left:0;right:0;border-radius:4px;background:color-mix(in srgb,var(--c) 34%,var(--surface));font:600 10.5px/13px var(--sans);font-style:normal;color:var(--ink);overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding:0 4px}
+.zs i.z2{background:color-mix(in srgb,var(--c) 17%,var(--surface))}
+#zmark{position:absolute;left:0;right:0;border:1.5px solid var(--gold);border-radius:5px;pointer-events:none}
+.qz h3{font-size:19px;line-height:1.35;margin:8px 0 14px}.qz p{color:var(--soft);margin:12px 0}.qz .links .btn{width:100%}
+.qa{display:block;width:100%;min-height:50px;margin-top:8px;padding:8px 14px;text-align:left;border:1px solid var(--line2);border-radius:12px;background:var(--panel);font-weight:600;cursor:pointer}
+.qa.ok{border-color:var(--green);color:var(--green)}.qa.no{border-color:var(--red);color:var(--red)}.qa:disabled{cursor:default;opacity:1}
+.box p{margin:8px 0 0}
+@media(min-width:760px){#zout{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:start}.zg{margin:0}}
+/* PC-Ansicht: ab 1100 px Breite alles größer und breiter */
+@media (min-width:1100px){.wrap{max-width:1120px;zoom:1.25;padding-top:22px}.ov{zoom:1.25}.list{grid-template-columns:repeat(3,minmax(0,1fr))!important}.stats{grid-template-columns:repeat(6,minmax(0,1fr))!important}}
+@media (min-width:1700px){.wrap{zoom:1.4}.ov{zoom:1.4}}
 </style>
-<div class="sec"><h2>Rangliste</h2><span class="lab">Antippen öffnet den Boxer</span></div>
-<div class="chips" id="rchips" style="margin-bottom:12px;flex-wrap:wrap;overflow:visible">
-  <button data-r="k" class="on">K.-o.-Siege</button><button data-r="q">K.-o.-Quote</button><button data-r="w">Siege</button><button data-r="s">WM-Siege</button><button data-r="x">WM-K.o.</button><button data-r="t">WM-Kämpfe</button><button data-r="p">Punktsiege</button>
+</head>
+<body>
+<div class="wrap">
+<div class="top">
+  <a class="back hid" id="back" href="https://start.kompassapps.de">‹ Startseite</a>
+  <button id="thBtn" aria-expanded="false" aria-controls="themes"><span id="thName">☾ Dunkel</span> ▾</button>
+  <div class="themes" id="themes" aria-label="Darstellung"><button data-t="auto">◐ Auto</button><button data-t="light">☀ Hell</button><button data-t="dark">☾ Dunkel</button><button data-t="mitternacht">Mitternacht</button><button data-t="grau">Grau</button><button data-t="schwarz">Schwarz</button><button data-t="sepia">Sepia</button></div>
 </div>
+<div class="lab">Bayazit Box-Chronik · Schwergewicht</div>
+<h1>Die Könige <span>im Ring</span></h1>
+<p class="lead" id="lead"><span id="zahl"></span> Schwergewichts-Weltmeister von Muhammad Ali bis heute, mit Bilanz und jedem WM-Kampf.</p>
+<nav class="tabs" id="tabs"><button data-v="" class="on">CHAMPIONS</button><button data-v="kaempfe">KÄMPFE</button><button data-v="rangliste">RANGLISTE</button><button data-v="vergleich">VERGLEICH</button><button data-v="zeitleiste">ZEITLEISTE</button><button data-v="quiz">QUIZ</button></nav>
+<button class="btn hid" id="zur">‹ Zurück</button>
+
+<section id="v-start">
+<div class="sfeld"><input id="q" type="search" placeholder="Boxer oder Gegner suchen …" aria-label="Boxer oder Gegner suchen" autocomplete="off"><button id="leer" class="hid" aria-label="Suche leeren">✕</button></div>
+<div class="nurstart">
+<div class="sec"><h2>Weltmeister</h2><span class="lab" data-stand></span></div>
+<div class="now" id="now"></div>
+<details class="was"><summary>Was bedeuten WBC, K.o. und Co.?</summary><div class="infos"><button class="ib" data-info="WBC">WBC</button><button class="ib" data-info="WBA">WBA</button><button class="ib" data-info="IBF">IBF</button><button class="ib" data-info="WBO">WBO</button><button class="ib" data-info="UNUM">Unumstritten</button><button class="ib" data-info="LIN">Linear</button><button class="ib" data-info="KO">K.o. / T.K.o.</button><button class="ib" data-info="PKT">Punkte</button></div></details>
+<div class="news" id="news"></div>
+<div class="sec"><h2>Noch aktiv</h2><span class="lab" id="akcount"></span></div>
+<div class="aktiv" id="aktiv"></div>
+<p class="hint" style="margin:8px 0 24px">Ohne die vier Weltmeister oben. Aktiv heißt: 2025 oder 2026 noch gekämpft.</p>
+</div>
+<div class="sec"><h2>Alle Champions</h2><span class="lab" id="count"></span></div>
+<div class="chips nurstart" id="chips"><button data-e="0" class="on">Alle</button><button data-e="u">♛ Unumstritten</button><button data-e="a">● Aktiv</button><button data-e="1960">60er/70er</button><button data-e="1980">80er</button><button data-e="1990">90er</button><button data-e="2000">2000er</button><button data-e="2010">2010er</button><button data-e="2020">2020er</button></div>
+<div class="list" id="list"></div>
+</section>
+
+<section id="v-kampf" class="hid">
+<div class="sec"><h2>Nächste Kämpfe</h2><span class="lab" data-stand></span></div>
+<div id="termine"></div>
+<p class="hint">Fest = Termin bestätigt · Geplant = erwartet, noch nicht unterschrieben · Angeordnet = vom Verband verlangt · Im Gespräch = nur angekündigt.</p>
+</section>
+
+<section id="v-detail" class="hid"><div id="detail"></div></section>
+
+<section id="v-rang" class="hid">
+<div class="sec"><h2>Rangliste</h2></div>
+<div class="chips" id="rchips"><button data-r="k" class="on">K.-o.-Siege</button><button data-r="q">K.-o.-Quote</button><button data-r="w">Siege</button><button data-r="s">WM-Siege</button><button data-r="x">WM-K.o.</button><button data-r="t">WM-Kämpfe</button><button data-r="p">Punktsiege</button></div>
+<p class="hint" id="rtext" style="margin:0 0 10px"></p>
 <div id="rang"></div>
 </section>
 
-<p class="hint" style="margin-top:26px">♛ = unumstrittener Weltmeister · ● = noch aktiv · ✝ = verstorben (mit Todesjahr) · S = Sieg · N = Niederlage · U = Unentschieden · O = ohne Wertung. „K.-o.-Siege“ zählen K. o., technischen K. o. und Aufgabe. Aufgeführt sind die Weltmeister von WBA, WBC und IBF seit Ali, die WBO ab 1999 (in Auswahl) – ohne Interims- und Nebentitel. Bilanzen ohne Gewähr; bei aktiven Boxern Stand 12.12.2026.</p>
-</div>
+<section id="v-vgl" class="hid">
+<div class="sec"><h2>Vergleich</h2></div>
+<div class="vwahl"><select id="va" aria-label="Erster Boxer"></select><button class="btn" id="tausch" aria-label="Boxer tauschen">⇄</button><select id="vb" aria-label="Zweiter Boxer"></select></div>
+<div id="vout"></div>
+</section>
 
+<section id="v-zeit" class="hid">
+<div class="sec" id="zkopf"><h2>Wer war Weltmeister?</h2></div>
+<div class="zreg"><button class="btn" id="zm" aria-label="Ein Jahr zurück">‹</button><div><div id="zj"></div><input type="range" id="zr" step="1" aria-label="Jahr wählen"></div><button class="btn" id="zp" aria-label="Ein Jahr weiter">›</button></div>
+<div id="zout"></div>
+<div class="zkopfz"><span></span><span style="color:var(--purple)">WBA</span><span style="color:var(--green)">WBC</span><span style="color:var(--blue)">IBF</span><span style="color:var(--orange)">WBO</span></div>
+<div id="zbild"></div>
+<p class="hint">Tippe in das Bild, um zu diesem Jahr zu springen. Lücken: Der Titel war nicht vergeben.</p>
+</section>
+
+<section id="v-quiz" class="hid"><div class="sec"><h2>Quiz</h2></div><div id="qout"></div></section>
+
+<p class="hint" style="margin-top:26px">♛ = unumstrittener Weltmeister · ● = noch aktiv · ✝ = verstorben (mit Todesjahr) · S = Sieg · N = Niederlage · U = Unentschieden · O = ohne Wertung. K.-o.-Siege zählen K. o., technischen K. o. und Aufgabe. Enthalten sind die Weltmeister von WBA, WBC und IBF seit Ali und der WBO ab 1999, dazu die regulären WBA-Champions; Interimstitel fehlen. Bilanzen ohne Gewähr. <span data-stand></span>.</p>
+</div>
 <div class="ov hid" id="ov"><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
 <script>
-var LAND={US:'USA',GB:'Großbritannien',DE:'Deutschland',UA:'Ukraine',RU:'Russland',ZA:'Südafrika',JM:'Jamaika',HR:'Kroatien',CA:'Kanada',NG:'Nigeria',NZ:'Neuseeland',UZ:'Usbekistan'};
+var LAND={US:'USA',GB:'Großbritannien',DE:'Deutschland',UA:'Ukraine',RU:'Russland',ZA:'Südafrika',JM:'Jamaika',HR:'Kroatien',CA:'Kanada',NG:'Nigeria',NZ:'Neuseeland',UZ:'Usbekistan',BY:'Belarus',SY:'Syrien',AU:'Australien',BG:'Bulgarien'};
 var FL={
 US:'<rect width="30" height="20" fill="#fff"/><g fill="#b22234"><rect width="30" height="2.9"/><rect y="5.7" width="30" height="2.9"/><rect y="11.4" width="30" height="2.9"/><rect y="17.1" width="30" height="2.9"/></g><rect width="13" height="11.4" fill="#3c3b6e"/><g fill="#fff"><circle cx="3" cy="3" r=".8"/><circle cx="6.5" cy="3" r=".8"/><circle cx="10" cy="3" r=".8"/><circle cx="4.7" cy="5.7" r=".8"/><circle cx="8.3" cy="5.7" r=".8"/><circle cx="3" cy="8.4" r=".8"/><circle cx="6.5" cy="8.4" r=".8"/><circle cx="10" cy="8.4" r=".8"/></g>',
 GB:'<rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6"/><path d="M15 0V20M0 10H30" stroke="#c8102e" stroke-width="3.4"/>',
@@ -246,24 +309,26 @@ HR:'<rect width="30" height="20" fill="#171796"/><rect width="30" height="13.4" 
 CA:'<rect width="30" height="20" fill="#fff"/><rect width="7.5" height="20" fill="#d80621"/><rect x="22.5" width="7.5" height="20" fill="#d80621"/><path d="M15 3.5l1.3 2.6 1.6-.8-.6 3.6 2-1.7.4 1.3 2.2-.4-.9 2.5.9.6-3.6 2.8.4 1.5-3.4-.5V17h-.6v-2.5l-3.4.5.4-1.5-3.6-2.8.9-.6-.9-2.5 2.2.4.4-1.3 2 1.7-.6-3.6 1.6.8z" fill="#d80621"/>',
 NG:'<rect width="30" height="20" fill="#fff"/><rect width="10" height="20" fill="#008751"/><rect x="20" width="10" height="20" fill="#008751"/>',
 NZ:'<rect width="30" height="20" fill="#012169"/><g transform="scale(.5)"><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6"/><path d="M15 0V20M0 10H30" stroke="#c8102e" stroke-width="3.4"/></g><g fill="#c8102e" stroke="#fff" stroke-width=".6"><circle cx="22.5" cy="4.5" r="1.3"/><circle cx="26" cy="9" r="1.3"/><circle cx="19.5" cy="10.5" r="1.3"/><circle cx="22.5" cy="16" r="1.5"/></g>',
-UZ:'<rect width="30" height="20" fill="#1eb53a"/><rect width="30" height="13.4" fill="#fff"/><rect width="30" height="6.7" fill="#0099b5"/><rect y="6.3" width="30" height=".8" fill="#ce1126"/><rect y="12.9" width="30" height=".8" fill="#ce1126"/><circle cx="5" cy="3.4" r="2" fill="#fff"/><circle cx="5.9" cy="3.4" r="1.7" fill="#0099b5"/>'
+UZ:'<rect width="30" height="20" fill="#1eb53a"/><rect width="30" height="13.4" fill="#fff"/><rect width="30" height="6.7" fill="#0099b5"/><rect y="6.3" width="30" height=".8" fill="#ce1126"/><rect y="12.9" width="30" height=".8" fill="#ce1126"/><circle cx="5" cy="3.4" r="2" fill="#fff"/><circle cx="5.9" cy="3.4" r="1.7" fill="#0099b5"/>',
+BY:'<rect width="30" height="20" fill="#c8313e"/><rect y="13.3" width="30" height="6.7" fill="#4aa657"/><rect width="3.4" height="20" fill="#fff"/><path d="M1.7 1l1.2 2-1.2 2-1.2-2zM1.7 6l1.2 2-1.2 2-1.2-2zM1.7 11l1.2 2-1.2 2-1.2-2zM1.7 16l1.2 1.7-1.2 1.7-1.2-1.7z" fill="#c8313e"/>',
+SY:'<rect width="30" height="20" fill="#000"/><rect width="30" height="13.4" fill="#fff"/><rect width="30" height="6.7" fill="#007a3d"/><g fill="#ce1126"><path d="M8 7.6l.6 1.7h1.8l-1.5 1.1.6 1.8L8 11.1l-1.5 1.1.6-1.8-1.5-1.1h1.8z"/><path d="M15 7.6l.6 1.7h1.8l-1.5 1.1.6 1.8-1.5-1.1-1.5 1.1.6-1.8-1.5-1.1h1.8z"/><path d="M22 7.6l.6 1.7h1.8l-1.5 1.1.6 1.8-1.5-1.1-1.5 1.1.6-1.8-1.5-1.1h1.8z"/></g>',
+AU:'<rect width="30" height="20" fill="#012169"/><g transform="scale(.5)"><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6"/><path d="M15 0V20M0 10H30" stroke="#c8102e" stroke-width="3.4"/></g><g fill="#fff"><circle cx="7.5" cy="15" r="1.9"/><circle cx="22.5" cy="3.6" r="1.1"/><circle cx="26.3" cy="7.4" r="1.1"/><circle cx="18.9" cy="9" r="1.1"/><circle cx="22.5" cy="16" r="1.2"/><circle cx="24.4" cy="10.8" r=".6"/></g>',
+BG:'<rect width="30" height="20" fill="#d62612"/><rect width="30" height="13.4" fill="#00966e"/><rect width="30" height="6.7" fill="#fff"/>'
 };
 function fl(c,w){w=w||24;return '<svg class="fl" width="'+w+'" height="'+Math.round(w*2/3)+'" viewBox="0 0 30 20" role="img" aria-label="'+(LAND[c]||c)+'">'+(FL[c]||'')+'</svg>'}
+function tag(t){var a=t.split('.');return new Date(+a[2],a[1]-1,+a[0])}
+function jahre(von,bis){var j=bis.getFullYear()-von.getFullYear();if(bis.getMonth()<von.getMonth()||(bis.getMonth()===von.getMonth()&&bis.getDate()<von.getDate()))j--;return j}
+
 var INFO={
 WBC:{t:'WBC',s:'World Boxing Council',p:'Einer der vier großen Weltverbände im Profiboxen. Jeder Verband führt eine eigene Rangliste und kürt einen eigenen Weltmeister – darum kann es im Schwergewicht bis zu vier Weltmeister gleichzeitig geben. Der WBC ist bekannt für seinen grünen Gürtel, der vielen als der begehrteste gilt.',d:[['Gegründet','1963'],['Sitz','Mexiko-Stadt'],['Gürtel','Grün-Gold'],['Bekannte Champions','Ali, Holmes, Tyson, Lewis, Vitali Klitschko, Fury']]},
-WBA:{t:'WBA',s:'World Boxing Association',p:'Der älteste der vier großen Weltverbände. Besonderheit: Die WBA vergibt oft zwei Titel in einer Klasse – den „Super“-Titel (der höhere) und den „regulären“ Titel. Das sorgt regelmäßig für Verwirrung, so wie aktuell: Joshua hält den „Super“-Titel, Gassijew den regulären.',d:[['Gegründet','1921 als NBA, seit 1962 WBA'],['Sitz','Panama'],['Gürtel','Schwarz-Gold'],['Bekannte Champions','Ali, Foreman, Holyfield, Walujew, Wladimir Klitschko, Usyk']]},
+WBA:{t:'WBA',s:'World Boxing Association',p:'Der älteste der vier großen Weltverbände. Besonderheit: Die WBA vergibt oft zwei Titel in einer Klasse – den „Super“-Titel (der höhere) und den „regulären“ Titel. Das sorgt regelmäßig für Verwirrung, so wie aktuell: Joshua hält den „Super“-Titel, Gassijew den regulären. Boxer, die nur den regulären Titel hatten, tragen in dieser App das Schildchen „WBA regulär“.',d:[['Gegründet','1921 als NBA, seit 1962 WBA'],['Sitz','Panama'],['Gürtel','Schwarz-Gold'],['Bekannte Champions','Ali, Foreman, Holyfield, Walujew, Wladimir Klitschko, Usyk']]},
 IBF:{t:'IBF',s:'International Boxing Federation',p:'Der dritte große Weltverband, in den USA gegründet. Die IBF gilt als streng: Wer seinen Pflichtherausforderer nicht boxt, verliert den Titel schnell am grünen Tisch. Erster Schwergewichts-Champion war Larry Holmes.',d:[['Gegründet','1983'],['Sitz','New Jersey, USA'],['Gürtel','Rot-Gold'],['Bekannte Champions','Holmes, Tyson, Lewis, Wladimir Klitschko, Joshua']]},
-WBO:{t:'WBO',s:'World Boxing Organization',p:'Der jüngste der vier großen Verbände. Anfangs wurde der Titel wenig beachtet – erst durch die Klitschkos wurde er im Schwergewicht richtig wichtig. Darum führt diese App die WBO-Weltmeister erst ab 1999.',d:[['Gegründet','1988'],['Sitz','San Juan, Puerto Rico'],['Gürtel','Braun-Gold'],['Bekannte Champions','Vitali und Wladimir Klitschko, Joshua, Usyk, Dubois']]},
+WBO:{t:'WBO',s:'World Boxing Organization',p:'Der jüngste der vier großen Verbände. Anfangs wurde der Titel wenig beachtet – erst durch die Klitschkos wurde er im Schwergewicht richtig wichtig. Darum führt diese App WBO-Weltmeister ab 1999; die Titelträger davor findest du in der Zeitleiste.',d:[['Gegründet','1988'],['Sitz','San Juan, Puerto Rico'],['Gürtel','Braun-Gold'],['Bekannte Champions','Vitali und Wladimir Klitschko, Joshua, Usyk, Dubois']]},
 UNUM:{t:'Unumstritten',s:'♛ Alle Gürtel in einer Hand',p:'Ein unumstrittener Weltmeister hält die Titel aller großen Verbände gleichzeitig. Zu Alis Zeit waren das zwei (WBA, WBC), bei Tyson drei (mit IBF), heute sind es vier (mit WBO). Das schafft nur ganz selten jemand – zuletzt Oleksandr Usyk 2024 und 2025. In der App erkennst du diese Boxer an der Krone ♛.'},
 LIN:{t:'Linear',s:'„Der Mann, der den Mann besiegt hat“',p:'Der lineare Weltmeister ist der Boxer, der den bisherigen Champion im Ring geschlagen hat – unabhängig davon, welche Verbandsgürtel er trägt. Diese Linie kann man nicht am grünen Tisch verlieren, nur durch eine Niederlage oder das Karriereende. Beispiel: Foreman blieb bis 1997 linearer Champion, obwohl ihm die Verbände die Gürtel längst weggenommen hatten.'},
 KO:{t:'K.o. / T.K.o.',s:'Vorzeitiger Sieg',p:'Zählt in der App als „Sieg durch K.o.“:',d:[['K.o.','Knockout: Der Boxer geht zu Boden und steht nicht auf, bevor der Ringrichter bis 10 gezählt hat.'],['T.K.o.','Technischer K.o.: Der Ringrichter bricht ab, weil sich ein Boxer nicht mehr verteidigen kann – oder der Ringarzt stoppt den Kampf wegen einer Verletzung.'],['Aufgabe','Die Ecke wirft das Handtuch oder der Boxer tritt zur nächsten Runde nicht mehr an.'],['Zahl dahinter','Die Runde, in der Schluss war – „K.o. 8“ heißt K.o. in Runde 8.']]},
 PKT:{t:'Punkte',s:'Sieg nicht durch K.o.',p:'Geht der Kampf über alle Runden (früher 15, seit den 1980ern 12), entscheiden drei Punktrichter. Jede Runde wird einzeln gewertet, meist 10:9 für den besseren Boxer.',d:[['Einstimmig','Alle drei Richter sehen denselben Sieger.'],['Mehrheit / geteilt','Die Richter sind sich nicht einig – es gewinnt, wen zwei von drei vorne haben.'],['Unentschieden','Kein Sieger. Der Weltmeister behält dann seinen Titel.'],['Disqualifikation','Sieg, weil der Gegner grob gegen die Regeln verstößt – etwa Tysons Ohrbiss 1997.'],['Ohne Wertung','Der Kampf wird nachträglich gestrichen, zum Beispiel wegen Dopings.']]}
 };
-function info(k){var x=INFO[k];if(!x)return;
-  var h='<div class="lab">'+esc(x.s)+'</div><h3>'+esc(x.t)+'</h3><p>'+esc(x.p)+'</p>';
-  if(x.d)h+='<dl>'+x.d.map(function(r){return '<dt>'+esc(r[0])+'</dt><dd>'+esc(r[1])+'</dd>'}).join('')+'</dl>';
-  $('sheet').innerHTML=h+'<button class="btn" id="zu">Schließen</button>';$('ov').classList.remove('hid');$('zu').focus()}
-function infoZu(){$('ov').classList.add('hid')}
 var BIO={
 ali:['17.01.1942','Louisville, Kentucky','03.06.2016'],frazier:['12.01.1944','Beaufort, South Carolina','07.11.2011'],foreman:['10.01.1949','Marshall, Texas','21.03.2025'],
 lspinks:['11.07.1953','St. Louis, Missouri','05.02.2021'],norton:['09.08.1943','Jacksonville, Illinois','18.09.2013'],holmes:['03.11.1949','Cuthbert, Georgia'],
@@ -282,25 +347,17 @@ haye:['13.10.1980','London'],powetkin:['02.09.1979','Kursk, Russland'],stiverne:
 fury:['12.08.1988','Manchester'],martin:['24.04.1986','St. Louis, Missouri','','Charles Martin (Boxer)'],joshua:['15.10.1989','Watford, England'],
 parker:['09.01.1992','Auckland, Neuseeland','','Joseph Parker (Boxer)'],ruizjr:['11.09.1989','Imperial, Kalifornien'],usyk:['17.01.1987','Simferopol, Krim'],
 dubois:['06.09.1997','London','','Daniel Dubois (Boxer)'],wardley:['12.12.1994','Ipswich, England'],kabayel:['23.09.1992','Leverkusen'],
-hrgovic:['04.06.1992','Zagreb, Kroatien'],gassiev:['12.10.1993','Wladikawkas, Russland']
+hrgovic:['04.06.1992','Zagreb, Kroatien'],gassiev:['12.10.1993','Wladikawkas, Russland'],
+terrell:['04.04.1939','Inverness, Mississippi','16.12.2014'],ellis:['24.02.1940','Louisville, Kentucky','06.05.2014'],ljachowitsch:['29.05.1976','Witebsk, Belarus (damals Sowjetunion)'],
+charr:['10.10.1984','Beirut, Libanon (andere Quellen: Homs, Syrien)'],browne:['14.04.1979','Auburn, Australien'],bryan:['23.08.1989','Albany, New York'],pulew:['04.05.1981','Sofia, Bulgarien']
 };
-function tag(t){var a=t.split('.');return new Date(+a[2],a[1]-1,+a[0])}
-function jahre(von,bis){var j=bis.getFullYear()-von.getFullYear();if(bis.getMonth()<von.getMonth()||(bis.getMonth()===von.getMonth()&&bis.getDate()<von.getDate()))j--;return j}
-function steck(b){var x=BIO[b.i];if(!x)return '';
-  var geb=tag(x[0]),h='<div class="box"><div class="lab">Steckbrief</div><dl class="bio"><dt>Geboren</dt><dd>'+x[0]+'</dd><dt>Geburtsort</dt><dd>'+esc(x[1])+'</dd>';
-  if(x[2])h+='<dt>Gestorben</dt><dd>'+x[2]+' · mit '+jahre(geb,tag(x[2]))+' Jahren</dd>';
-  else h+='<dt>Alter</dt><dd>'+jahre(geb,new Date())+' Jahre</dd>';
-  h+='<dt>Land</dt><dd>'+fl(b.f,20)+' '+esc(LAND[b.f])+'</dd><dt>Erster Titel</dt><dd>'+b.y+'</dd></dl>';
-  var w=encodeURIComponent(x[3]||b.n.replace(/[„“]/g,'"')),bild=encodeURIComponent(b.n.replace(/„[^“]*“ /,'')+' boxer');
-  h+='<div class="links"><a class="lk" target="_blank" rel="noopener" href="https://de.wikipedia.org/w/index.php?search='+w+'">Wikipedia öffnen ›</a><a class="lk" target="_blank" rel="noopener" href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search='+bild+'">Bilder ansehen ›</a></div><p class="hint">Die Links öffnen Wikipedia und die freie Bildersammlung Wikimedia Commons.</p></div>';
-  return h}
 var B=[
 {i:'ali',n:'Muhammad Ali',f:'US',b:'1942–2016',y:1964,r:'1964–67 · 1974–78 · 1978–79',t:['WBA','WBC'],u:1,w:56,l:5,d:0,k:37,x:'„The Greatest“. Dreimal Weltmeister. 1967 wurde ihm der Titel aberkannt, weil er den Wehrdienst verweigerte – erst 1974 holte er ihn in Kinshasa gegen Foreman zurück.',q:[[1964,'Sonny Liston','S','Aufgabe n. 6'],[1965,'Sonny Liston','S','K.o. 1'],[1965,'Floyd Patterson','S','T.K.o. 12'],[1966,'George Chuvalo','S','Punkte'],[1966,'Henry Cooper','S','T.K.o. 6'],[1966,'Brian London','S','K.o. 3'],[1966,'Karl Mildenberger','S','T.K.o. 12'],[1966,'Cleveland Williams','S','T.K.o. 3'],[1967,'Ernie Terrell','S','Punkte'],[1967,'Zora Folley','S','K.o. 7'],[1971,'Joe Frazier','N','Punkte'],[1974,'George Foreman','S','K.o. 8'],[1975,'Chuck Wepner','S','T.K.o. 15'],[1975,'Ron Lyle','S','T.K.o. 11'],[1975,'Joe Bugner','S','Punkte'],[1975,'Joe Frazier','S','Aufgabe n. 14'],[1976,'Jean-Pierre Coopman','S','K.o. 5'],[1976,'Jimmy Young','S','Punkte'],[1976,'Richard Dunn','S','T.K.o. 5'],[1976,'Ken Norton','S','Punkte'],[1977,'Alfredo Evangelista','S','Punkte'],[1977,'Earnie Shavers','S','Punkte'],[1978,'Leon Spinks','N','Punkte'],[1978,'Leon Spinks','S','Punkte'],[1980,'Larry Holmes','N','Aufgabe n. 10']]},
 {i:'frazier',n:'Joe Frazier',f:'US',b:'1944–2011',y:1968,r:'1968–1973',t:['WBA','WBC'],u:1,w:32,l:4,d:1,k:27,x:'„Smokin’ Joe“. Schlug Ali 1971 im „Kampf des Jahrhunderts“ nach Punkten. Verlor nur gegen Ali und Foreman.',q:[[1968,'Buster Mathis','S','T.K.o. 11'],[1968,'Manuel Ramos','S','T.K.o. 2'],[1968,'Oscar Bonavena','S','Punkte'],[1969,'Dave Zyglewicz','S','K.o. 1'],[1969,'Jerry Quarry','S','T.K.o. 7'],[1970,'Jimmy Ellis','S','Aufgabe n. 4'],[1970,'Bob Foster','S','K.o. 2'],[1971,'Muhammad Ali','S','Punkte'],[1972,'Terry Daniels','S','T.K.o. 4'],[1972,'Ron Stander','S','Aufgabe n. 4'],[1973,'George Foreman','N','T.K.o. 2'],[1975,'Muhammad Ali','N','Aufgabe n. 14']]},
-{i:'foreman',n:'George Foreman',f:'US',b:'1949–2025',y:1973,r:'1973–74 · 1994–97',t:['WBA','WBC','IBF'],u:1,w:76,l:5,d:0,k:68,x:'„Big George“. Wurde 1994 mit 45 Jahren noch einmal Weltmeister – der älteste Schwergewichts-Champion der Geschichte.',q:[[1973,'Joe Frazier','S','T.K.o. 2'],[1973,'José Roman','S','K.o. 1'],[1974,'Ken Norton','S','T.K.o. 2'],[1974,'Muhammad Ali','N','K.o. 8'],[1991,'Evander Holyfield','N','Punkte'],[1993,'Tommy Morrison','N','Punkte'],[1994,'Michael Moorer','S','K.o. 10'],[1995,'Axel Schulz','S','Punkte'],[1997,'Shannon Briggs','N','Punkte']]},
+{i:'foreman',n:'George Foreman',f:'US',b:'1949–2025',y:1973,r:'1973–74 · 1994–97',t:['WBA','WBC','IBF'],u:1,w:76,l:5,d:0,k:68,x:'„Big George“. Wurde 1994 mit 45 Jahren noch einmal Weltmeister – der älteste Schwergewichts-Champion der Geschichte.',q:[[1973,'Joe Frazier','S','T.K.o. 2'],[1973,'José Roman','S','K.o. 1'],[1974,'Ken Norton','S','T.K.o. 2'],[1974,'Muhammad Ali','N','K.o. 8'],[1991,'Evander Holyfield','N','Punkte'],[1993,'Tommy Morrison','N','Punkte'],[1994,'Michael Moorer','S','K.o. 10'],[1995,'Axel Schulz','S','Punkte'],[1997,'Shannon Briggs','N','Punkte','n']]},
 {i:'lspinks',n:'Leon Spinks',f:'US',b:'1953–2021',y:1978,r:'1978',t:['WBA','WBC'],u:1,w:26,l:17,d:3,k:14,x:'Schlug Ali in seinem erst achten Profikampf – eine der größten Überraschungen der Boxgeschichte. Sieben Monate später holte Ali sich den Titel zurück.',q:[[1978,'Muhammad Ali','S','Punkte'],[1978,'Muhammad Ali','N','Punkte'],[1981,'Larry Holmes','N','T.K.o. 3']]},
 {i:'norton',n:'Ken Norton',f:'US',b:'1943–2013',y:1978,r:'1978',t:['WBC'],w:42,l:7,d:1,k:33,x:'Brach Ali 1973 den Kiefer. Bekam den WBC-Titel 1978 am grünen Tisch zugesprochen und verlor ihn im ersten Kampf an Holmes.',q:[[1974,'George Foreman','N','T.K.o. 2'],[1976,'Muhammad Ali','N','Punkte'],[1978,'Larry Holmes','N','Punkte']]},
-{i:'holmes',n:'Larry Holmes',f:'US',b:'*1949',y:1978,r:'1978–1985',t:['WBC','IBF'],w:69,l:6,d:0,k:44,x:'„The Easton Assassin“. Über sieben Jahre Weltmeister mit 20 Titelverteidigungen, 48 Siege in Folge.',q:[[1978,'Ken Norton','S','Punkte'],[1978,'Alfredo Evangelista','S','K.o. 7'],[1979,'Osvaldo Ocasio','S','T.K.o. 7'],[1979,'Mike Weaver','S','T.K.o. 12'],[1979,'Earnie Shavers','S','T.K.o. 11'],[1980,'Lorenzo Zanon','S','T.K.o. 6'],[1980,'Leroy Jones','S','T.K.o. 8'],[1980,'Scott LeDoux','S','T.K.o. 7'],[1980,'Muhammad Ali','S','Aufgabe n. 10'],[1981,'Trevor Berbick','S','Punkte'],[1981,'Leon Spinks','S','T.K.o. 3'],[1981,'Renaldo Snipes','S','T.K.o. 11'],[1982,'Gerry Cooney','S','T.K.o. 13'],[1982,'Randall Cobb','S','Punkte'],[1983,'Lucien Rodriguez','S','Punkte'],[1983,'Tim Witherspoon','S','Punkte'],[1983,'Scott Frank','S','T.K.o. 5'],[1983,'Marvis Frazier','S','T.K.o. 1'],[1984,'James „Bonecrusher“ Smith','S','T.K.o. 12'],[1985,'David Bey','S','T.K.o. 10'],[1985,'Carl Williams','S','Punkte'],[1985,'Michael Spinks','N','Punkte'],[1986,'Michael Spinks','N','Punkte'],[1988,'Mike Tyson','N','T.K.o. 4'],[1992,'Evander Holyfield','N','Punkte'],[1995,'Oliver McCall','N','Punkte']]},
+{i:'holmes',n:'Larry Holmes',f:'US',b:'*1949',y:1978,r:'1978–1985',t:['WBC','IBF'],w:69,l:6,d:0,k:44,x:'„The Easton Assassin“. Über sieben Jahre Weltmeister mit 20 Titelverteidigungen (19 davon um einen Verbandsgürtel), 48 Siege in Folge.',q:[[1978,'Ken Norton','S','Punkte'],[1978,'Alfredo Evangelista','S','K.o. 7'],[1979,'Osvaldo Ocasio','S','T.K.o. 7'],[1979,'Mike Weaver','S','T.K.o. 12'],[1979,'Earnie Shavers','S','T.K.o. 11'],[1980,'Lorenzo Zanon','S','K.o. 6'],[1980,'Leroy Jones','S','T.K.o. 8'],[1980,'Scott LeDoux','S','T.K.o. 7'],[1980,'Muhammad Ali','S','Aufgabe n. 10'],[1981,'Trevor Berbick','S','Punkte'],[1981,'Leon Spinks','S','T.K.o. 3'],[1981,'Renaldo Snipes','S','T.K.o. 11'],[1982,'Gerry Cooney','S','T.K.o. 13'],[1982,'Randall Cobb','S','Punkte'],[1983,'Lucien Rodriguez','S','Punkte'],[1983,'Tim Witherspoon','S','Punkte'],[1983,'Scott Frank','S','T.K.o. 5'],[1983,'Marvis Frazier','S','T.K.o. 1','n'],[1984,'James „Bonecrusher“ Smith','S','T.K.o. 12'],[1985,'David Bey','S','T.K.o. 10'],[1985,'Carl Williams','S','Punkte'],[1985,'Michael Spinks','N','Punkte'],[1986,'Michael Spinks','N','Punkte'],[1988,'Mike Tyson','N','T.K.o. 4'],[1992,'Evander Holyfield','N','Punkte'],[1995,'Oliver McCall','N','Punkte']]},
 {i:'tate',n:'John Tate',f:'US',b:'1955–1998',y:1979,r:'1979–1980',t:['WBA'],w:34,l:3,d:0,k:23,x:'Gewann den WBA-Titel in Südafrika vor über 80.000 Zuschauern und verlor ihn 45 Sekunden vor Schluss durch K. o.',q:[[1979,'Gerrie Coetzee','S','Punkte'],[1980,'Mike Weaver','N','K.o. 15']]},
 {i:'weaver',n:'Mike Weaver',f:'US',b:'*1951',y:1980,r:'1980–1982',t:['WBA'],w:41,l:18,d:1,k:28,x:'Lag gegen Tate nach Punkten klar hinten und schlug ihn in der letzten Runde k. o.',q:[[1979,'Larry Holmes','N','T.K.o. 12'],[1980,'John Tate','S','K.o. 15'],[1980,'Gerrie Coetzee','S','K.o. 13'],[1981,'James Tillis','S','Punkte'],[1982,'Michael Dokes','N','T.K.o. 1'],[1983,'Michael Dokes','U','Unentschieden'],[1985,'Pinklon Thomas','N','K.o. 8']]},
 {i:'dokes',n:'Michael Dokes',f:'US',b:'1958–2012',y:1982,r:'1982–1983',t:['WBA'],w:53,l:6,d:2,k:34,x:'Wurde nach nur 63 Sekunden gegen Weaver Weltmeister – ein umstrittener Abbruch.',q:[[1982,'Mike Weaver','S','T.K.o. 1'],[1983,'Mike Weaver','U','Unentschieden'],[1983,'Gerrie Coetzee','N','K.o. 10'],[1993,'Riddick Bowe','N','T.K.o. 1']]},
@@ -309,149 +366,328 @@ var B=[
 {i:'thomas',n:'Pinklon Thomas',f:'US',b:'*1958',y:1984,r:'1984–1986',t:['WBC'],w:43,l:7,d:1,k:34,x:'Bekannt für seinen harten Jab.',q:[[1984,'Tim Witherspoon','S','Punkte'],[1985,'Mike Weaver','S','K.o. 8'],[1986,'Trevor Berbick','N','Punkte'],[1987,'Mike Tyson','N','T.K.o. 6']]},
 {i:'page',n:'Greg Page',f:'US',b:'1958–2009',y:1984,r:'1984–1985',t:['WBA'],w:58,l:17,d:1,k:48,x:'Gewann den Titel in Südafrika gegen Coetzee.',q:[[1984,'Tim Witherspoon','N','Punkte'],[1984,'Gerrie Coetzee','S','K.o. 8'],[1985,'Tony Tubbs','N','Punkte']]},
 {i:'tubbs',n:'Tony Tubbs',f:'US',b:'*1958',y:1985,r:'1985–1986',t:['WBA'],w:47,l:10,d:0,k:25,x:'Schneller Techniker. Verlor 1988 in Tokio gegen Tyson.',q:[[1985,'Greg Page','S','Punkte'],[1986,'Tim Witherspoon','N','Punkte'],[1988,'Mike Tyson','N','T.K.o. 2']]},
-{i:'mspinks',n:'Michael Spinks',f:'US',b:'*1956',y:1985,r:'1985–1988',t:['IBF'],w:31,l:1,d:0,k:21,x:'Bruder von Leon Spinks. Erster Halbschwergewichts-Champion, der auch Weltmeister im Schwergewicht wurde. Einzige Niederlage: gegen Tyson.',q:[[1985,'Larry Holmes','S','Punkte'],[1986,'Larry Holmes','S','Punkte'],[1986,'Steffen Tangstad','S','T.K.o. 4'],[1987,'Gerry Cooney','S','T.K.o. 5'],[1988,'Mike Tyson','N','K.o. 1']]},
+{i:'mspinks',n:'Michael Spinks',f:'US',b:'*1956',y:1985,r:'1985–1987',t:['IBF'],w:31,l:1,d:0,k:21,x:'Bruder von Leon Spinks. Erster Halbschwergewichts-Champion, der auch Weltmeister im Schwergewicht wurde. Legte den IBF-Gürtel 1987 ab, blieb aber linearer Champion. Einzige Niederlage: gegen Tyson.',q:[[1985,'Larry Holmes','S','Punkte'],[1986,'Larry Holmes','S','Punkte'],[1986,'Steffen Tangstad','S','T.K.o. 4'],[1987,'Gerry Cooney','S','T.K.o. 5','n'],[1988,'Mike Tyson','N','K.o. 1']]},
 {i:'berbick',n:'Trevor Berbick',f:'JM',b:'1954–2006',y:1986,r:'1986',t:['WBC'],w:49,l:11,d:1,k:33,x:'Letzter Gegner von Muhammad Ali (1981). Verlor seinen Titel an den 20-jährigen Tyson.',q:[[1981,'Larry Holmes','N','Punkte'],[1986,'Pinklon Thomas','S','Punkte'],[1986,'Mike Tyson','N','T.K.o. 2']]},
 {i:'smith',n:'James „Bonecrusher“ Smith',f:'US',b:'*1953',y:1986,r:'1986–1987',t:['WBA'],w:44,l:17,d:1,k:32,x:'Erster Schwergewichts-Weltmeister mit Hochschulabschluss. Sprang kurzfristig ein und gewann in Runde 1.',q:[[1984,'Larry Holmes','N','T.K.o. 12'],[1986,'Tim Witherspoon','S','T.K.o. 1'],[1987,'Mike Tyson','N','Punkte']]},
-{i:'tucker',n:'Tony Tucker',f:'US',b:'*1958',y:1987,r:'1987',t:['IBF'],w:57,l:7,d:0,k:47,x:'Nur 64 Tage Weltmeister – dann kam Tyson.',q:[[1987,'James „Buster“ Douglas','S','T.K.o. 10'],[1987,'Mike Tyson','N','Punkte'],[1993,'Lennox Lewis','N','Punkte'],[1995,'Bruce Seldon','N','T.K.o. 7']]},
+{i:'tucker',n:'Tony Tucker',f:'US',b:'*1958',y:1987,r:'1987',t:['IBF'],w:57,l:7,d:0,k:47,x:'Nur 64 Tage Weltmeister – dann kam Tyson.',q:[[1987,'James „Buster“ Douglas','S','T.K.o. 10'],[1987,'Mike Tyson','N','Punkte'],[1993,'Lennox Lewis','N','Punkte'],[1995,'Bruce Seldon','N','T.K.o. 7'],[1997,'Herbie Hide','N','T.K.o. 2']]},
 {i:'tyson',n:'Mike Tyson',f:'US',b:'*1966',y:1986,r:'1986–1990 · 1996',t:['WBA','WBC','IBF'],u:1,w:50,l:7,d:0,k:44,x:'„Iron Mike“. Mit 20 Jahren jüngster Schwergewichts-Weltmeister aller Zeiten. Vereinte 1987 alle drei Gürtel.',q:[[1986,'Trevor Berbick','S','T.K.o. 2'],[1987,'James „Bonecrusher“ Smith','S','Punkte'],[1987,'Pinklon Thomas','S','T.K.o. 6'],[1987,'Tony Tucker','S','Punkte'],[1987,'Tyrell Biggs','S','T.K.o. 7'],[1988,'Larry Holmes','S','T.K.o. 4'],[1988,'Tony Tubbs','S','T.K.o. 2'],[1988,'Michael Spinks','S','K.o. 1'],[1989,'Frank Bruno','S','T.K.o. 5'],[1989,'Carl Williams','S','T.K.o. 1'],[1990,'James „Buster“ Douglas','N','K.o. 10'],[1996,'Frank Bruno','S','T.K.o. 3'],[1996,'Bruce Seldon','S','T.K.o. 1'],[1996,'Evander Holyfield','N','T.K.o. 11'],[1997,'Evander Holyfield','N','Disqualifikation 3'],[2002,'Lennox Lewis','N','K.o. 8']]},
 {i:'douglas',n:'James „Buster“ Douglas',f:'US',b:'*1960',y:1990,r:'1990',t:['WBA','WBC','IBF'],u:1,w:38,l:6,d:1,k:25,x:'Schlug als 42:1-Außenseiter den ungeschlagenen Tyson in Tokio k. o. – die wohl größte Sensation im Boxen.',q:[[1987,'Tony Tucker','N','T.K.o. 10'],[1990,'Mike Tyson','S','K.o. 10'],[1990,'Evander Holyfield','N','K.o. 3']]},
 {i:'holyfield',n:'Evander Holyfield',f:'US',b:'*1962',y:1990,r:'1990–92 · 1993–94 · 1996–99 · 2000–01',t:['WBA','WBC','IBF'],u:1,w:44,l:10,d:2,k:29,x:'„The Real Deal“. Als Einziger viermal Weltmeister im Schwergewicht. Tyson biss ihm 1997 ein Stück vom Ohr ab.',q:[[1990,'James „Buster“ Douglas','S','K.o. 3'],[1991,'George Foreman','S','Punkte'],[1991,'Bert Cooper','S','T.K.o. 7'],[1992,'Larry Holmes','S','Punkte'],[1992,'Riddick Bowe','N','Punkte'],[1993,'Riddick Bowe','S','Punkte'],[1994,'Michael Moorer','N','Punkte'],[1996,'Mike Tyson','S','T.K.o. 11'],[1997,'Mike Tyson','S','Disqualifikation 3'],[1997,'Michael Moorer','S','Aufgabe n. 8'],[1998,'Vaughn Bean','S','Punkte'],[1999,'Lennox Lewis','U','Unentschieden'],[1999,'Lennox Lewis','N','Punkte'],[2000,'John Ruiz','S','Punkte'],[2001,'John Ruiz','N','Punkte'],[2001,'John Ruiz','U','Unentschieden'],[2002,'Chris Byrd','N','Punkte'],[2007,'Sultan Ibragimow','N','Punkte'],[2008,'Nikolai Walujew','N','Punkte']]},
-{i:'bowe',n:'Riddick Bowe',f:'US',b:'*1967',y:1992,r:'1992–1993',t:['WBA','WBC','IBF'],u:1,w:43,l:1,d:0,k:33,x:'„Big Daddy“. Legendäre Trilogie gegen Holyfield. Warf den WBC-Gürtel in eine Mülltonne, statt gegen Lewis anzutreten.',q:[[1992,'Evander Holyfield','S','Punkte'],[1993,'Michael Dokes','S','T.K.o. 1'],[1993,'Jesse Ferguson','S','K.o. 2'],[1993,'Evander Holyfield','N','Punkte'],[1995,'Herbie Hide','S','K.o. 6'],[1995,'Jorge Luis González','S','K.o. 6']]},
-{i:'lewis',n:'Lennox Lewis',f:'GB',b:'*1965',y:1993,r:'1993–94 · 1997–2001 · 2001–04',t:['WBC','WBA','IBF'],u:1,w:41,l:2,d:1,k:32,x:'Unumstrittener Weltmeister 1999. Hat jeden Gegner besiegt, gegen den er je im Ring stand – beide Niederlagen revanchierte er.',q:[[1993,'Tony Tucker','S','Punkte'],[1993,'Frank Bruno','S','T.K.o. 7'],[1994,'Phil Jackson','S','T.K.o. 8'],[1994,'Oliver McCall','N','T.K.o. 2'],[1997,'Oliver McCall','S','T.K.o. 5'],[1997,'Henry Akinwande','S','Disqualifikation 5'],[1997,'Andrew Golota','S','K.o. 1'],[1998,'Shannon Briggs','S','T.K.o. 5'],[1998,'Željko Mavrović','S','Punkte'],[1999,'Evander Holyfield','U','Unentschieden'],[1999,'Evander Holyfield','S','Punkte'],[2000,'Michael Grant','S','K.o. 2'],[2000,'Frans Botha','S','T.K.o. 2'],[2000,'David Tua','S','Punkte'],[2001,'Hasim Rahman','N','K.o. 5'],[2001,'Hasim Rahman','S','K.o. 4'],[2002,'Mike Tyson','S','K.o. 8'],[2003,'Vitali Klitschko','S','T.K.o. 6']]},
-{i:'moorer',n:'Michael Moorer',f:'US',b:'*1967',y:1994,r:'1994 · 1996–1997',t:['WBA','IBF'],w:52,l:4,d:1,k:40,x:'Erster Linksausleger als Schwergewichts-Weltmeister. Holte den IBF-Titel 1996 in Dortmund gegen Axel Schulz.',q:[[1992,'Bert Cooper','S','T.K.o. 5'],[1994,'Evander Holyfield','S','Punkte'],[1994,'George Foreman','N','K.o. 10'],[1996,'Axel Schulz','S','Punkte'],[1996,'Frans Botha','S','T.K.o. 12'],[1997,'Vaughn Bean','S','Punkte'],[1997,'Evander Holyfield','N','Aufgabe n. 8']]},
-{i:'mccall',n:'Oliver McCall',f:'US',b:'*1965',y:1994,r:'1994–1995',t:['WBC'],w:59,l:14,d:0,k:38,x:'Fügte Lennox Lewis die erste Niederlage zu. Wurde in seiner ganzen Karriere nie k. o. geschlagen.',q:[[1994,'Lennox Lewis','S','T.K.o. 2'],[1995,'Larry Holmes','S','Punkte'],[1995,'Frank Bruno','N','Punkte'],[1997,'Lennox Lewis','N','T.K.o. 5']]},
+{i:'bowe',n:'Riddick Bowe',f:'US',b:'*1967',y:1992,r:'1992–93 · 1995–96',t:['WBA','WBC','IBF','WBO'],u:1,w:43,l:1,d:0,k:33,x:'„Big Daddy“. Legendäre Trilogie gegen Holyfield. Warf den WBC-Gürtel in eine Mülltonne, statt gegen Lewis anzutreten.',q:[[1992,'Evander Holyfield','S','Punkte'],[1993,'Michael Dokes','S','T.K.o. 1'],[1993,'Jesse Ferguson','S','K.o. 2'],[1993,'Evander Holyfield','N','Punkte'],[1995,'Herbie Hide','S','K.o. 6'],[1995,'Jorge Luis González','S','K.o. 6']]},
+{i:'lewis',n:'Lennox Lewis',f:'GB',b:'*1965',y:1992,r:'1992–94 · 1997–2001 · 2001–04',t:['WBC','WBA','IBF'],u:1,w:41,l:2,d:1,k:32,x:'Unumstrittener Weltmeister 1999. Hat jeden Gegner besiegt, gegen den er je im Ring stand – beide Niederlagen revanchierte er.',q:[[1993,'Tony Tucker','S','Punkte'],[1993,'Frank Bruno','S','T.K.o. 7'],[1994,'Phil Jackson','S','T.K.o. 8'],[1994,'Oliver McCall','N','T.K.o. 2'],[1997,'Oliver McCall','S','T.K.o. 5'],[1997,'Henry Akinwande','S','Disqualifikation 5'],[1997,'Andrew Golota','S','K.o. 1'],[1998,'Shannon Briggs','S','T.K.o. 5'],[1998,'Željko Mavrović','S','Punkte'],[1999,'Evander Holyfield','U','Unentschieden'],[1999,'Evander Holyfield','S','Punkte'],[2000,'Michael Grant','S','K.o. 2'],[2000,'Frans Botha','S','T.K.o. 2'],[2000,'David Tua','S','Punkte'],[2001,'Hasim Rahman','N','K.o. 5'],[2001,'Hasim Rahman','S','K.o. 4'],[2002,'Mike Tyson','S','K.o. 8'],[2003,'Vitali Klitschko','S','T.K.o. 6']]},
+{i:'moorer',n:'Michael Moorer',f:'US',b:'*1967',y:1992,r:'1992–93 · 1994 · 1996–97',t:['WBO','WBA','IBF'],w:52,l:4,d:1,k:40,x:'Erster Rechtsausleger (Linkshänder) als Schwergewichts-Weltmeister. Holte den IBF-Titel 1996 in Dortmund gegen Axel Schulz.',q:[[1992,'Bert Cooper','S','T.K.o. 5'],[1994,'Evander Holyfield','S','Punkte'],[1994,'George Foreman','N','K.o. 10'],[1996,'Axel Schulz','S','Punkte'],[1996,'Frans Botha','S','T.K.o. 12'],[1997,'Vaughn Bean','S','Punkte'],[1997,'Evander Holyfield','N','Aufgabe n. 8']]},
+{i:'mccall',n:'Oliver McCall',f:'US',b:'*1965',y:1994,r:'1994–1995',t:['WBC'],w:62,l:14,d:1,k:41,x:'Fügte Lennox Lewis die erste Niederlage zu. Stand noch im November 2026 mit 61 Jahren im Ring – und gewann.',q:[[1994,'Lennox Lewis','S','T.K.o. 2'],[1995,'Larry Holmes','S','Punkte'],[1995,'Frank Bruno','N','Punkte'],[1997,'Lennox Lewis','N','T.K.o. 5']]},
 {i:'bruno',n:'Frank Bruno',f:'GB',b:'*1961',y:1995,r:'1995–1996',t:['WBC'],w:40,l:5,d:0,k:38,x:'Englands Publikumsliebling. Wurde im vierten WM-Anlauf endlich Weltmeister.',q:[[1986,'Tim Witherspoon','N','T.K.o. 11'],[1989,'Mike Tyson','N','T.K.o. 5'],[1993,'Lennox Lewis','N','T.K.o. 7'],[1995,'Oliver McCall','S','Punkte'],[1996,'Mike Tyson','N','T.K.o. 3']]},
 {i:'seldon',n:'Bruce Seldon',f:'US',b:'*1967',y:1995,r:'1995–1996',t:['WBA'],w:40,l:8,d:0,k:36,x:'Verlor den Titel in nur 109 Sekunden gegen Tyson.',q:[[1995,'Tony Tucker','S','T.K.o. 7'],[1995,'Joe Hipp','S','T.K.o. 10'],[1996,'Mike Tyson','N','T.K.o. 1']]},
-{i:'rahman',n:'Hasim Rahman',f:'US',b:'*1972',y:2001,r:'2001 · 2005–2006',t:['WBC','IBF'],w:50,l:9,d:2,k:41,x:'„The Rock“. Schlug Lewis 2001 in Südafrika sensationell k. o. – und verlor den Rückkampf ebenso.',q:[[2001,'Lennox Lewis','S','K.o. 5'],[2001,'Lennox Lewis','N','K.o. 4'],[2005,'Monte Barrett','S','Punkte'],[2006,'James Toney','U','Unentschieden'],[2006,'Oleg Maskajew','N','T.K.o. 12'],[2008,'Wladimir Klitschko','N','T.K.o. 7'],[2012,'Alexander Powetkin','N','T.K.o. 2']]},
+{i:'rahman',n:'Hasim Rahman',f:'US',b:'*1972',y:2001,r:'2001 · 2005–2006',t:['WBC','IBF'],w:50,l:9,d:2,k:41,x:'„The Rock“. Schlug Lewis 2001 in Südafrika sensationell k. o. – und verlor den Rückkampf ebenso.',q:[[2001,'Lennox Lewis','S','K.o. 5'],[2001,'Lennox Lewis','N','K.o. 4'],[2005,'Monte Barrett','S','Punkte'],[2006,'James Toney','U','Unentschieden'],[2006,'Oleg Maskajew','N','T.K.o. 12'],[2008,'Wladimir Klitschko','N','T.K.o. 7'],[2012,'Alexander Powetkin','N','T.K.o. 2','r']]},
 {i:'ruiz',n:'John Ruiz',f:'US',b:'*1972',y:2001,r:'2001–03 · 2004–05',t:['WBA'],w:44,l:9,d:1,k:30,x:'„The Quietman“. Erster Latino-Weltmeister im Schwergewicht. Drei Kämpfe in Folge gegen Holyfield.',q:[[2000,'Evander Holyfield','N','Punkte'],[2001,'Evander Holyfield','S','Punkte'],[2001,'Evander Holyfield','U','Unentschieden'],[2002,'Kirk Johnson','S','Disqualifikation 10'],[2003,'Roy Jones Jr.','N','Punkte'],[2004,'Fres Oquendo','S','T.K.o. 11'],[2004,'Andrew Golota','S','Punkte'],[2005,'James Toney','O','ohne Wertung'],[2005,'Nikolai Walujew','N','Punkte'],[2008,'Nikolai Walujew','N','Punkte'],[2010,'David Haye','N','T.K.o. 9']]},
 {i:'jones',n:'Roy Jones Jr.',f:'US',b:'*1969',y:2003,r:'2003',t:['WBA'],w:66,l:10,d:0,k:47,x:'Kam aus dem Mittelgewicht und holte 2003 den WBA-Titel im Schwergewicht – danach ging er zurück ins Halbschwergewicht.',q:[[2003,'John Ruiz','S','Punkte']]},
-{i:'byrd',n:'Chris Byrd',f:'US',b:'*1970',y:2000,r:'2000 · 2002–2006',t:['WBO','IBF'],w:41,l:5,d:1,k:22,x:'Kleiner, flinker Linksausleger. Gewann gegen Vitali Klitschko, verlor zweimal gegen Wladimir.',q:[[2000,'Vitali Klitschko','S','Aufgabe n. 9'],[2000,'Wladimir Klitschko','N','Punkte'],[2002,'Evander Holyfield','S','Punkte'],[2003,'Fres Oquendo','S','Punkte'],[2004,'Andrew Golota','U','Unentschieden'],[2004,'Jameel McCline','S','Punkte'],[2005,'DaVarryl Williamson','S','Punkte'],[2006,'Wladimir Klitschko','N','T.K.o. 7']]},
+{i:'byrd',n:'Chris Byrd',f:'US',b:'*1970',y:2000,r:'2000 · 2002–2006',t:['WBO','IBF'],w:41,l:5,d:1,k:22,x:'Kleiner, flinker Rechtsausleger (Linkshänder). Gewann gegen Vitali Klitschko, verlor zweimal gegen Wladimir.',q:[[2000,'Vitali Klitschko','S','Aufgabe n. 9'],[2000,'Wladimir Klitschko','N','Punkte'],[2002,'Evander Holyfield','S','Punkte'],[2003,'Fres Oquendo','S','Punkte'],[2004,'Andrew Golota','U','Unentschieden'],[2004,'Jameel McCline','S','Punkte'],[2005,'DaVarryl Williamson','S','Punkte'],[2006,'Wladimir Klitschko','N','T.K.o. 7']]},
 {i:'vitali',n:'Vitali Klitschko',f:'UA',b:'*1971',y:1999,r:'1999–2000 · 2004–05 · 2008–13',t:['WBO','WBC'],w:45,l:2,d:0,k:41,x:'„Dr. Eisenfaust“. Ging in 47 Kämpfen nie zu Boden. Beide Niederlagen kamen durch Verletzungen. Heute Bürgermeister von Kiew.',q:[[1999,'Herbie Hide','S','K.o. 2'],[1999,'Ed Mahone','S','T.K.o. 3'],[1999,'Obed Sullivan','S','Aufgabe n. 9'],[2000,'Chris Byrd','N','Aufgabe n. 9'],[2003,'Lennox Lewis','N','T.K.o. 6'],[2004,'Corrie Sanders','S','T.K.o. 8'],[2004,'Danny Williams','S','T.K.o. 8'],[2008,'Samuel Peter','S','Aufgabe n. 8'],[2009,'Juan Carlos Gómez','S','T.K.o. 9'],[2009,'Chris Arreola','S','Aufgabe n. 10'],[2009,'Kevin Johnson','S','Punkte'],[2010,'Albert Sosnowski','S','K.o. 10'],[2010,'Shannon Briggs','S','Punkte'],[2011,'Odlanier Solís','S','K.o. 1'],[2011,'Tomasz Adamek','S','T.K.o. 10'],[2012,'Dereck Chisora','S','Punkte'],[2012,'Manuel Charr','S','T.K.o. 4']]},
 {i:'wladimir',n:'Wladimir Klitschko',f:'UA',b:'*1976',y:2000,r:'2000–2003 · 2006–2015',t:['WBO','IBF','WBA'],w:64,l:5,d:0,k:53,x:'„Dr. Steelhammer“. Über neun Jahre am Stück Weltmeister, 18 Titelverteidigungen in Folge. Verlor 2015 in Düsseldorf gegen Fury.',q:[[2000,'Chris Byrd','S','Punkte'],[2001,'Derrick Jefferson','S','T.K.o. 2'],[2001,'Charles Shufford','S','T.K.o. 6'],[2002,'Frans Botha','S','T.K.o. 8'],[2002,'Ray Mercer','S','T.K.o. 6'],[2002,'Jameel McCline','S','Aufgabe n. 10'],[2003,'Corrie Sanders','N','T.K.o. 2'],[2004,'Lamon Brewster','N','T.K.o. 5'],[2006,'Chris Byrd','S','T.K.o. 7'],[2006,'Calvin Brock','S','T.K.o. 7'],[2007,'Ray Austin','S','K.o. 2'],[2007,'Lamon Brewster','S','Aufgabe n. 6'],[2008,'Sultan Ibragimow','S','Punkte'],[2008,'Tony Thompson','S','K.o. 11'],[2008,'Hasim Rahman','S','T.K.o. 7'],[2009,'Ruslan Tschagajew','S','Aufgabe n. 9'],[2010,'Eddie Chambers','S','K.o. 12'],[2010,'Samuel Peter','S','K.o. 10'],[2011,'David Haye','S','Punkte'],[2012,'Jean-Marc Mormeck','S','K.o. 4'],[2012,'Tony Thompson','S','T.K.o. 6'],[2012,'Mariusz Wach','S','Punkte'],[2013,'Francesco Pianeta','S','T.K.o. 6'],[2013,'Alexander Powetkin','S','Punkte'],[2014,'Alex Leapai','S','T.K.o. 5'],[2014,'Kubrat Pulew','S','K.o. 5'],[2015,'Bryant Jennings','S','Punkte'],[2015,'Tyson Fury','N','Punkte'],[2017,'Anthony Joshua','N','T.K.o. 11']]},
 {i:'sanders',n:'Corrie Sanders',f:'ZA',b:'1966–2012',y:2003,r:'2003',t:['WBO'],w:42,l:4,d:0,k:31,x:'Schlug Wladimir Klitschko 2003 in Hannover in zwei Runden – eine riesige Überraschung.',q:[[2003,'Wladimir Klitschko','S','T.K.o. 2'],[2004,'Vitali Klitschko','N','T.K.o. 8']]},
 {i:'brewster',n:'Lamon Brewster',f:'US',b:'*1973',y:2004,r:'2004–2006',t:['WBO'],w:35,l:6,d:0,k:30,x:'Drehte den Kampf gegen Wladimir Klitschko, als er schon fast verloren war.',q:[[2004,'Wladimir Klitschko','S','T.K.o. 5'],[2004,'Kali Meehan','S','Punkte'],[2005,'Andrew Golota','S','T.K.o. 1'],[2005,'Luan Krasniqi','S','T.K.o. 9'],[2006,'Sergei Ljachowitsch','N','Punkte'],[2007,'Wladimir Klitschko','N','Aufgabe n. 6']]},
-{i:'briggs',n:'Shannon Briggs',f:'US',b:'*1971',y:2006,r:'2006–2007',t:['WBO'],w:60,l:6,d:1,k:53,x:'Besiegte 1997 Foreman und holte 2006 den WBO-Titel mit einem K. o. eine Sekunde vor dem Schlussgong.',q:[[1997,'George Foreman','S','Punkte'],[1998,'Lennox Lewis','N','T.K.o. 5'],[2006,'Sergei Ljachowitsch','S','T.K.o. 12'],[2007,'Sultan Ibragimow','N','Punkte'],[2010,'Vitali Klitschko','N','Punkte']]},
+{i:'briggs',n:'Shannon Briggs',f:'US',b:'*1971',y:2006,r:'2006–2007',t:['WBO'],w:60,l:6,d:1,k:53,x:'Besiegte 1997 Foreman und holte 2006 den WBO-Titel mit einem K. o. eine Sekunde vor dem Schlussgong.',q:[[1997,'George Foreman','S','Punkte','n'],[1998,'Lennox Lewis','N','T.K.o. 5'],[2006,'Sergei Ljachowitsch','S','T.K.o. 12'],[2007,'Sultan Ibragimow','N','Punkte'],[2010,'Vitali Klitschko','N','Punkte']]},
 {i:'ibragimow',n:'Sultan Ibragimow',f:'RU',b:'*1975',y:2007,r:'2007–2008',t:['WBO'],w:22,l:1,d:1,k:17,x:'Olympia-Silber 2000. Einzige Niederlage: die Titelvereinigung gegen Wladimir Klitschko.',q:[[2007,'Shannon Briggs','S','Punkte'],[2007,'Evander Holyfield','S','Punkte'],[2008,'Wladimir Klitschko','N','Punkte']]},
 {i:'walujew',n:'Nikolai Walujew',f:'RU',b:'*1973',y:2005,r:'2005–07 · 2008–09',t:['WBA'],w:50,l:2,d:0,k:34,x:'Mit 2,13 m und rund 150 kg der größte und schwerste Weltmeister der Geschichte.',q:[[2005,'John Ruiz','S','Punkte'],[2006,'Owen Beck','S','T.K.o. 3'],[2006,'Monte Barrett','S','T.K.o. 11'],[2007,'Jameel McCline','S','Aufgabe n. 3'],[2007,'Ruslan Tschagajew','N','Punkte'],[2008,'John Ruiz','S','Punkte'],[2008,'Evander Holyfield','S','Punkte'],[2009,'David Haye','N','Punkte']]},
-{i:'tschagajew',n:'Ruslan Tschagajew',f:'UZ',b:'*1978',y:2007,r:'2007–2009',t:['WBA'],w:34,l:3,d:1,k:21,x:'Lebte und boxte in Hamburg. Fügte Walujew die erste Niederlage zu.',q:[[2007,'Nikolai Walujew','S','Punkte'],[2008,'Matt Skelton','S','Punkte'],[2009,'Wladimir Klitschko','N','Aufgabe n. 9'],[2011,'Alexander Powetkin','N','Punkte']]},
+{i:'tschagajew',n:'Ruslan Tschagajew',f:'UZ',b:'*1978',y:2007,r:'2007–2009 · 2014–16 regulär',t:['WBA'],w:34,l:3,d:1,k:21,x:'Lebte und boxte in Hamburg. Fügte Walujew die erste Niederlage zu.',q:[[2007,'Nikolai Walujew','S','Punkte'],[2008,'Matt Skelton','S','Punkte'],[2009,'Wladimir Klitschko','N','Aufgabe n. 9'],[2011,'Alexander Powetkin','N','Punkte','r'],[2014,'Fres Oquendo','S','Punkte','r'],[2015,'Francesco Pianeta','S','T.K.o. 1','r'],[2016,'Lucas Browne','N','T.K.o. 10','r']]},
 {i:'maskajew',n:'Oleg Maskajew',f:'RU',b:'*1969',y:2006,r:'2006–2008',t:['WBC'],w:39,l:7,d:0,k:28,x:'Schlug Rahman zweimal – 1999 flog Rahman dabei aus dem Ring.',q:[[2006,'Hasim Rahman','S','T.K.o. 12'],[2006,'Peter Okhello','S','Punkte'],[2008,'Samuel Peter','N','T.K.o. 6']]},
 {i:'peter',n:'Samuel Peter',f:'NG',b:'*1980',y:2008,r:'2008',t:['WBC'],w:38,l:9,d:0,k:31,x:'„The Nigerian Nightmare“. Verlor den Titel beim Comeback von Vitali Klitschko.',q:[[2008,'Oleg Maskajew','S','T.K.o. 6'],[2008,'Vitali Klitschko','N','Aufgabe n. 8'],[2010,'Wladimir Klitschko','N','K.o. 10']]},
 {i:'haye',n:'David Haye',f:'GB',b:'*1980',y:2009,r:'2009–2011',t:['WBA'],w:28,l:4,d:0,k:26,x:'„The Hayemaker“. Kam aus dem Cruisergewicht und besiegte den 45 kg schwereren Walujew in Nürnberg.',q:[[2009,'Nikolai Walujew','S','Punkte'],[2010,'John Ruiz','S','T.K.o. 9'],[2010,'Audley Harrison','S','T.K.o. 3'],[2011,'Wladimir Klitschko','N','Punkte']]},
-{i:'powetkin',n:'Alexander Powetkin',f:'RU',b:'*1979',y:2011,r:'2011–2013',t:['WBA'],w:36,l:3,d:1,k:25,x:'Olympiasieger 2004. Hielt den regulären WBA-Titel, während Wladimir Klitschko „Superchampion“ war.',q:[[2011,'Ruslan Tschagajew','S','Punkte'],[2011,'Cedric Boswell','S','K.o. 8'],[2012,'Marco Huck','S','Punkte'],[2012,'Hasim Rahman','S','T.K.o. 2'],[2013,'Andrzej Wawrzyk','S','T.K.o. 3'],[2013,'Wladimir Klitschko','N','Punkte'],[2018,'Anthony Joshua','N','T.K.o. 7']]},
-{i:'stiverne',n:'Bermane Stiverne',f:'CA',b:'*1978',y:2014,r:'2014–2015',t:['WBC'],w:25,l:5,d:1,k:21,x:'Erster in Haiti geborener Schwergewichts-Weltmeister. Der Einzige, der mit Wilder über die volle Distanz ging – bis Fury kam.',q:[[2014,'Chris Arreola','S','T.K.o. 6'],[2015,'Deontay Wilder','N','Punkte'],[2017,'Deontay Wilder','N','K.o. 1']]},
+{i:'powetkin',n:'Alexander Powetkin',f:'RU',b:'*1979',y:2011,r:'2011–2013',t:['WBA'],reg:1,w:36,l:3,d:1,k:25,x:'Olympiasieger 2004. Hielt den regulären WBA-Titel, während Wladimir Klitschko „Superchampion“ war.',q:[[2011,'Ruslan Tschagajew','S','Punkte','r'],[2011,'Cedric Boswell','S','K.o. 8','r'],[2012,'Marco Huck','S','Punkte','r'],[2012,'Hasim Rahman','S','T.K.o. 2','r'],[2013,'Andrzej Wawrzyk','S','T.K.o. 3','r'],[2013,'Wladimir Klitschko','N','Punkte'],[2018,'Anthony Joshua','N','T.K.o. 7']]},
+{i:'stiverne',n:'Bermane Stiverne',f:'CA',b:'*1978',y:2014,r:'2014–2015',t:['WBC'],w:25,l:5,d:1,k:21,x:'Erster in Haiti geborener Schwergewichts-Weltmeister. Der Einzige, der mit Wilder über die volle Distanz ging – bis Fury kam.',q:[[2014,'Chris Arreola','S','T.K.o. 6'],[2015,'Deontay Wilder','N','Punkte'],[2017,'Deontay Wilder','N','K.o. 1'],[2021,'Trevor Bryan','N','T.K.o. 11','r']]},
 {i:'wilder',n:'Deontay Wilder',f:'US',b:'*1985',y:2015,r:'2015–2020',t:['WBC'],w:45,l:5,d:1,k:43,x:'„The Bronze Bomber“. Einer der härtesten Schläger der Geschichte, zehn Titelverteidigungen. Verlor am 11.12.2026 in Cardiff durch K. o. in Runde 3 gegen Martin Bakole.',q:[[2015,'Bermane Stiverne','S','Punkte'],[2015,'Eric Molina','S','K.o. 9'],[2015,'Johann Duhaupas','S','T.K.o. 11'],[2016,'Artur Szpilka','S','K.o. 9'],[2016,'Chris Arreola','S','Aufgabe n. 8'],[2017,'Gerald Washington','S','T.K.o. 5'],[2017,'Bermane Stiverne','S','K.o. 1'],[2018,'Luis Ortiz','S','T.K.o. 10'],[2018,'Tyson Fury','U','Unentschieden'],[2019,'Dominic Breazeale','S','K.o. 1'],[2019,'Luis Ortiz','S','K.o. 7'],[2020,'Tyson Fury','N','T.K.o. 7'],[2021,'Tyson Fury','N','K.o. 11']]},
 {i:'fury',n:'Tyson Fury',f:'GB',b:'*1988',y:2015,r:'2015–16 · 2020–2024',t:['WBA','IBF','WBO','WBC'],w:36,l:3,d:1,k:25,x:'„The Gypsy King“. Entthronte Wladimir Klitschko 2015 in Düsseldorf. Verlor zweimal gegen Usyk und am 11.12.2026 in Cardiff nach Punkten gegen Joshua.',q:[[2015,'Wladimir Klitschko','S','Punkte'],[2018,'Deontay Wilder','U','Unentschieden'],[2020,'Deontay Wilder','S','T.K.o. 7'],[2021,'Deontay Wilder','S','K.o. 11'],[2022,'Dillian Whyte','S','T.K.o. 6'],[2022,'Dereck Chisora','S','T.K.o. 10'],[2024,'Oleksandr Usyk','N','Punkte'],[2024,'Oleksandr Usyk','N','Punkte'],[2026,'Anthony Joshua','N','Punkte']]},
-{i:'martin',n:'Charles Martin',f:'US',b:'*1986',y:2016,r:'2016',t:['IBF'],x:'Nur 85 Tage Weltmeister – eine der kürzesten Regentschaften. Gewann den Titel, weil sich sein Gegner am Knie verletzte.',q:[[2016,'Wjatscheslaw Glaskow','S','T.K.o. 3'],[2016,'Anthony Joshua','N','K.o. 2']]},
+{i:'martin',n:'Charles Martin',f:'US',b:'*1986',y:2016,r:'2016',t:['IBF'],w:30,l:6,d:1,k:27,x:'Nur 85 Tage Weltmeister – eine der kürzesten Regentschaften. Gewann den Titel, weil sich sein Gegner am Knie verletzte.',q:[[2016,'Wjatscheslaw Glaskow','S','T.K.o. 3'],[2016,'Anthony Joshua','N','K.o. 2']]},
 {i:'joshua',n:'Anthony Joshua',f:'GB',b:'*1989',y:2016,r:'2016–19 · 2019–21 · seit Dez. 2026',t:['IBF','WBA','WBO'],now:1,w:31,l:4,d:0,k:27,x:'Olympiasieger 2012. Beendete 2017 vor 90.000 Fans in Wembley die Karriere von Wladimir Klitschko. Schlug am 11.12.2026 in Cardiff Tyson Fury nach Punkten und ist damit zum dritten Mal Weltmeister.',q:[[2016,'Charles Martin','S','K.o. 2'],[2016,'Dominic Breazeale','S','T.K.o. 7'],[2016,'Eric Molina','S','T.K.o. 3'],[2017,'Wladimir Klitschko','S','T.K.o. 11'],[2017,'Carlos Takam','S','T.K.o. 10'],[2018,'Joseph Parker','S','Punkte'],[2018,'Alexander Powetkin','S','T.K.o. 7'],[2019,'Andy Ruiz Jr.','N','T.K.o. 7'],[2019,'Andy Ruiz Jr.','S','Punkte'],[2020,'Kubrat Pulew','S','K.o. 9'],[2021,'Oleksandr Usyk','N','Punkte'],[2022,'Oleksandr Usyk','N','Punkte'],[2024,'Daniel Dubois','N','K.o. 5'],[2026,'Tyson Fury','S','Punkte']]},
 {i:'parker',n:'Joseph Parker',f:'NZ',b:'*1992',y:2016,r:'2016–2018',t:['WBO'],w:36,l:4,d:0,k:24,x:'Erster Schwergewichts-Weltmeister aus Neuseeland. Fordert am 30. Januar 2027 Dubois heraus.',q:[[2016,'Andy Ruiz Jr.','S','Punkte'],[2017,'Razvan Cojanu','S','Punkte'],[2017,'Hughie Fury','S','Punkte'],[2018,'Anthony Joshua','N','Punkte']]},
 {i:'ruizjr',n:'Andy Ruiz Jr.',f:'US',b:'*1989',y:2019,r:'2019',t:['WBA','IBF','WBO'],w:35,l:3,d:1,k:22,x:'In Kalifornien geboren, boxt für Mexiko. Sprang kurzfristig ein und schlug Joshua in New York sensationell – erster Weltmeister mexikanischer Herkunft. Verlor im September 2026 sein Comeback gegen Damian Knyba nach Punkten.',q:[[2016,'Joseph Parker','N','Punkte'],[2019,'Anthony Joshua','S','T.K.o. 7'],[2019,'Anthony Joshua','N','Punkte']]},
 {i:'usyk',n:'Oleksandr Usyk',f:'UA',b:'*1987',y:2021,r:'2021–2026',t:['WBA','IBF','WBO','WBC'],u:1,w:25,l:0,d:0,k:16,x:'Ungeschlagen. 2024 erster unumstrittener Weltmeister seit Lennox Lewis, 2025 zum zweiten Mal. Legte im Juni 2026 alle Gürtel freiwillig nieder.',q:[[2021,'Anthony Joshua','S','Punkte'],[2022,'Anthony Joshua','S','Punkte'],[2023,'Daniel Dubois','S','K.o. 9'],[2024,'Tyson Fury','S','Punkte'],[2024,'Tyson Fury','S','Punkte'],[2025,'Daniel Dubois','S','K.o. 5'],[2026,'Rico Verhoeven','S','T.K.o. 11']]},
-{i:'dubois',n:'Daniel Dubois',f:'GB',b:'*1997',y:2024,r:'2024–25 · seit Mai 2026',t:['IBF','WBO'],now:1,w:24,l:3,d:0,k:23,x:'„Dynamite“. Zweimal Weltmeister. Stand gegen Wardley zweimal am Boden und gewann trotzdem. Nächster Gegner: Joseph Parker am 30. Januar 2027.',q:[[2023,'Oleksandr Usyk','N','K.o. 9'],[2024,'Anthony Joshua','S','K.o. 5'],[2025,'Oleksandr Usyk','N','K.o. 5'],[2026,'Fabio Wardley','S','T.K.o. 11'],[2026,'Fabio Wardley','S','T.K.o. 2']]},
+{i:'dubois',n:'Daniel Dubois',f:'GB',b:'*1997',y:2024,r:'2024–25 · seit Mai 2026',t:['IBF','WBO'],now:1,w:24,l:3,d:0,k:23,x:'„Dynamite“. Zweimal Weltmeister, dazu 2022–23 regulärer WBA-Champion. Stand gegen Wardley zweimal am Boden und gewann trotzdem. Nächster Gegner: Joseph Parker am 30. Januar 2027.',q:[[2022,'Trevor Bryan','S','K.o. 4','r'],[2022,'Kevin Lerena','S','T.K.o. 3','r'],[2023,'Oleksandr Usyk','N','K.o. 9'],[2024,'Anthony Joshua','S','K.o. 5'],[2025,'Oleksandr Usyk','N','K.o. 5'],[2026,'Fabio Wardley','S','T.K.o. 11'],[2026,'Fabio Wardley','S','T.K.o. 2']]},
 {i:'wardley',n:'Fabio Wardley',f:'GB',b:'*1994',y:2025,r:'2025–2026',t:['WBO'],w:20,l:2,d:1,k:19,x:'Hatte nie einen Amateurkampf. Wurde Ende 2025 zum WBO-Weltmeister ernannt, nachdem Usyk den Gürtel abgab.',q:[[2026,'Daniel Dubois','N','T.K.o. 11'],[2026,'Daniel Dubois','N','T.K.o. 2']]},
 {i:'kabayel',n:'Agit Kabayel',f:'DE',b:'*1992',y:2026,r:'seit Juni 2026',t:['WBC'],now:1,w:28,l:0,d:0,k:20,x:'Der Bochumer ist der erste deutsche Schwergewichts-Weltmeister seit Max Schmeling 1932. Bekam den Titel zugesprochen, als Usyk verzichtete, und verteidigte ihn vor rund 50.000 Fans in Düsseldorf.',q:[[2026,'Nelson Hysa','S','T.K.o. 2']]},
-{i:'hrgovic',n:'Filip Hrgović',f:'HR',b:'*1992',y:2026,r:'seit August 2026',t:['IBF'],now:1,w:22,l:1,d:0,x:'Erster kroatischer Weltmeister im Schwergewicht. Lag gegen den 21-jährigen Moses Itauma klar zurück, war am Boden – und gewann in Runde 9.',q:[[2026,'Moses Itauma','S','T.K.o. 9']]},
-{i:'gassiev',n:'Murat Gassijew',f:'RU',b:'*1993',y:2026,r:'2026',t:['WBA'],w:34,l:2,d:0,k:27,x:'Früherer Cruisergewichts-Weltmeister. Wurde nach Usyks Verzicht im Juni 2026 zum WBA-Weltmeister hochgestuft. Im Herbst vergab die WBA den höheren „Super“-Titel an den Sieger von Fury gegen Joshua – Gassijew hält seitdem den regulären Titel.',q:[[2026,'Peter Kadiru','S','T.K.o. 6']]}
+{i:'hrgovic',n:'Filip Hrgović',f:'HR',b:'*1992',y:2026,r:'seit August 2026',t:['IBF'],now:1,w:21,l:1,d:0,k:16,x:'Erster kroatischer Weltmeister im Schwergewicht. Lag gegen den 21-jährigen Moses Itauma klar zurück, war am Boden – und gewann in Runde 9.',q:[[2026,'Moses Itauma','S','T.K.o. 9']]},
+{i:'gassiev',n:'Murat Gassijew',f:'RU',b:'*1993',y:2025,r:'seit Dez. 2025',t:['WBA'],reg:1,w:34,l:2,d:0,k:27,x:'Früherer Cruisergewichts-Weltmeister. Schlug im Dezember 2025 Kubrat Pulew k. o. und holte den regulären WBA-Titel. Wurde nach Usyks Verzicht im Juni 2026 zum WBA-Weltmeister hochgestuft. Im Herbst vergab die WBA den höheren „Super“-Titel an den Sieger von Fury gegen Joshua – Gassijew hält seitdem den regulären Titel.',q:[[2025,'Kubrat Pulew','S','K.o. 6','r'],[2026,'Peter Kadiru','S','T.K.o. 6']]},
+{i:'terrell',n:'Ernie Terrell',f:'US',b:'1939–2014',y:1965,r:'1965–1967',t:['WBA'],w:46,l:9,d:0,k:21,x:'Mit 1,98 m einer der größten Champions seiner Zeit. Bekam den freien WBA-Titel, als der Verband Ali nicht mehr anerkannte – 1967 holte Ali ihn sich in 15 Runden zurück.',q:[[1965,'Eddie Machen','S','Punkte'],[1965,'George Chuvalo','S','Punkte'],[1966,'Doug Jones','S','Punkte'],[1967,'Muhammad Ali','N','Punkte']]},
+{i:'ellis',n:'Jimmy Ellis',f:'US',b:'1940–2014',y:1968,r:'1968–1970',t:['WBA'],w:40,l:12,d:1,k:24,x:'Kam wie Ali aus Louisville. Gewann den WBA-Titel, der nach Alis Sperre frei war, und verlor ihn an Joe Frazier.',q:[[1968,'Jerry Quarry','S','Punkte'],[1968,'Floyd Patterson','S','Punkte'],[1970,'Joe Frazier','N','Aufgabe n. 4']]},
+{i:'ljachowitsch',n:'Sergei Ljachowitsch',f:'BY',b:'*1976',y:2006,r:'2006',t:['WBO'],w:27,l:9,d:0,k:17,x:'Erster Schwergewichts-Weltmeister aus Belarus. Verlor den Gürtel sieben Monate später in der allerletzten Runde an Briggs.',q:[[2006,'Lamon Brewster','S','Punkte'],[2006,'Shannon Briggs','N','T.K.o. 12']]},
+{i:'charr',n:'Manuel Charr',f:'SY',b:'*1984',y:2017,r:'2017–21 · 2023–24',t:['WBA'],reg:1,w:34,l:5,d:0,k:20,x:'Heißt eigentlich Mahmoud Charr, lebt in Köln und boxt seit seiner Jugend in Deutschland. Hielt zweimal den regulären WBA-Titel.',q:[[2012,'Vitali Klitschko','N','T.K.o. 4'],[2017,'Alexander Ustinow','S','Punkte','r'],[2024,'Kubrat Pulew','N','Punkte','r']]},
+{i:'browne',n:'Lucas Browne',f:'AU',b:'*1979',y:2016,r:'2016',t:['WBA'],reg:1,w:31,l:7,d:0,k:27,x:'Gewann den regulären WBA-Titel in Grosny gegen Tschagajew. Nach einem positiven Dopingtest verlor er ihn schon nach gut zwei Monaten wieder.',q:[[2016,'Ruslan Tschagajew','S','T.K.o. 10','r']]},
+{i:'bryan',n:'Trevor Bryan',f:'US',b:'*1989',y:2021,r:'2021–2022',t:['WBA'],reg:1,w:22,l:2,d:0,k:15,x:'Regulärer WBA-Champion in der Zeit, als Joshua und Usyk den Super-Titel hielten. Verlor den Gürtel an Daniel Dubois.',q:[[2021,'Bermane Stiverne','S','T.K.o. 11','r'],[2022,'Jonathan Guidry','S','Punkte','r'],[2022,'Daniel Dubois','N','K.o. 4','r']]},
+{i:'pulew',n:'Kubrat Pulew',f:'BG',b:'*1981',y:2024,r:'2024–2025',t:['WBA'],reg:1,w:32,l:4,d:0,k:14,x:'Bekam im dritten WM-Anlauf mit 43 Jahren doch noch einen Gürtel: den regulären WBA-Titel, in seiner Heimatstadt Sofia.',q:[[2014,'Wladimir Klitschko','N','K.o. 5'],[2020,'Anthony Joshua','N','K.o. 9'],[2024,'Manuel Charr','S','Punkte','r'],[2025,'Murat Gassijew','N','K.o. 6','r']]}
 ];
+var STAND='23.12.2026'; /* einziges Datum für die ganze App */
+var MASS={ /* Größe cm, Reichweite cm, R = Rechtsausleger (Linkshänder) */
+ali:[191,198],frazier:[182,187],foreman:[192,199],lspinks:[185,193],norton:[191,203],holmes:[191,206],tate:[193],weaver:[185],dokes:[191],coetzee:[192],witherspoon:[191],thomas:[191],page:[189],tubbs:[191],mspinks:[188,193],berbick:[188,198],smith:[193,208],tucker:[196],tyson:[178,180],douglas:[192,211],holyfield:[189,197],bowe:[196,206],lewis:[196,213],moorer:[188,198,'R'],mccall:[188,208],bruno:[191,208],seldon:[185],rahman:[189],ruiz:[188,198],jones:[180,188],byrd:[182,0,'R'],vitali:[201,203],wladimir:[198,206],sanders:[193,0,'R'],brewster:[188],briggs:[193],ibragimow:[188,0,'R'],walujew:[213,216],tschagajew:[185,188,'R'],maskajew:[191],peter:[188],haye:[191,198],powetkin:[188,191],stiverne:[188,203],wilder:[201,211],fury:[206,216],martin:[196,203,'R'],joshua:[198,208],parker:[193,193],ruizjr:[188,188],usyk:[191,198,'R'],dubois:[196,198],wardley:[196],kabayel:[191],hrgovic:[198],gassiev:[193],
+terrell:[198,208],ellis:[185,193],ljachowitsch:[193,189],charr:[192,195],browne:[196,196],bryan:[193,201],pulew:[194,202]};
+/* exakte Artikel in der deutschen Wikipedia */
+var WIKI={terrell:'Ernie Terrell',ellis:'Jimmy Ellis (Boxer)',smith:'James Smith (Boxer)',tate:'John Tate (Boxer)',weaver:'Mike Weaver (Boxer)',page:'Greg Page',douglas:'James Douglas (Boxer)',jones:'Roy Jones junior',walujew:'Nikolai Sergejewitsch Walujew',ljachowitsch:'Sjarhej Ljachowitsch',maskajew:'Oleg Alexandrowitsch Maskajew',tschagajew:'Ruslan Chagayev',ibragimow:'Sultan-Achmed Magomedsalichowitsch Ibragimow',powetkin:'Alexander Wladimirowitsch Powetkin',martin:'Charles Martin (Boxer)',ruizjr:'Andy Ruiz',usyk:'Oleksandr Ussyk',dubois:'Daniel Dubois (Boxer)',charr:'Mahmoud Charr',pulew:'Kubrat Pulew'};
+var SUCHE={hrgovic:1,wardley:1,kabayel:1,gassiev:1,browne:1}; /* Artikelname nicht gesichert: Suche öffnen */
+/* andere Schreibweisen für die Suche */
+var ALIAS={'Nikolai Walujew':'nikolay valuev','Alexander Powetkin':'povetkin','Ruslan Tschagajew':'chagaev chagayev','Sultan Ibragimow':'ibragimov','Oleg Maskajew':'maskaev','Sergei Ljachowitsch':'liakhovich lyakhovich siarhei','Murat Gassijew':'gassiev','Kubrat Pulew':'pulev','Oleksandr Usyk':'ussyk usik alexander','Wjatscheslaw Glaskow':'glazkov','Manuel Charr':'mahmoud','Alexander Ustinow':'ustinov','Wladimir Klitschko':'vladimir klichko','Vitali Klitschko':'witali klichko','Agit Kabayel':'kabayell','Muhammad Ali':'cassius clay'};
+/* Regentschaften: Gürtel, von, bis ('' = heute), Boxer-id oder Name */
+var REG={
+WBA:[['1964-02-25','1964-09-14','ali'],['1965-03-05','1967-02-06','terrell'],['1967-02-06','1967-04-28','ali'],['1968-04-27','1970-02-16','ellis'],['1970-02-16','1973-01-22','frazier'],['1973-01-22','1974-10-30','foreman'],['1974-10-30','1978-02-15','ali'],['1978-02-15','1978-09-15','lspinks'],['1978-09-15','1979-07-03','ali'],['1979-10-20','1980-03-31','tate'],['1980-03-31','1982-12-10','weaver'],['1982-12-10','1983-09-23','dokes'],['1983-09-23','1984-12-01','coetzee'],['1984-12-01','1985-04-29','page'],['1985-04-29','1986-01-17','tubbs'],['1986-01-17','1986-12-12','witherspoon'],['1986-12-12','1987-03-07','smith'],['1987-03-07','1990-02-11','tyson'],['1990-02-11','1990-10-25','douglas'],['1990-10-25','1992-11-13','holyfield'],['1992-11-13','1993-11-06','bowe'],['1993-11-06','1994-04-22','holyfield'],['1994-04-22','1994-11-05','moorer'],['1994-11-05','1995-03-04','foreman'],['1995-04-08','1996-09-07','seldon'],['1996-09-07','1996-11-09','tyson'],['1996-11-09','1999-11-13','holyfield'],['1999-11-13','2000-04-12','lewis'],['2000-08-12','2001-03-03','holyfield'],['2001-03-03','2003-03-01','ruiz'],['2003-03-01','2004-02-24','jones'],['2004-02-24','2005-12-17','ruiz'],['2005-12-17','2007-04-14','walujew'],['2007-04-14','2008-07-03','tschagajew'],['2008-08-30','2009-11-07','walujew'],['2009-11-07','2011-07-02','haye'],['2011-07-02','2015-11-28','wladimir'],['2015-11-28','2016-10-12','fury'],['2017-04-29','2019-06-01','joshua'],['2019-06-01','2019-12-07','ruizjr'],['2019-12-07','2021-09-25','joshua'],['2021-09-25','2026-06-26','usyk'],['2026-06-26','2026-12-11','gassiev'],['2026-12-11','','joshua']],
+WBC:[['1964-02-25','1969-03-06','ali'],['1970-02-16','1973-01-22','frazier'],['1973-01-22','1974-10-30','foreman'],['1974-10-30','1978-02-15','ali'],['1978-02-15','1978-03-18','lspinks'],['1978-03-18','1978-06-09','norton'],['1978-06-09','1983-12-11','holmes'],['1984-03-09','1984-08-31','witherspoon'],['1984-08-31','1986-03-22','thomas'],['1986-03-22','1986-11-22','berbick'],['1986-11-22','1990-02-11','tyson'],['1990-02-11','1990-10-25','douglas'],['1990-10-25','1992-11-13','holyfield'],['1992-11-13','1992-12-14','bowe'],['1992-12-14','1994-09-24','lewis'],['1994-09-24','1995-09-02','mccall'],['1995-09-02','1996-03-16','bruno'],['1996-03-16','1996-09-24','tyson'],['1997-02-07','2001-04-22','lewis'],['2001-04-22','2001-11-17','rahman'],['2001-11-17','2004-02-06','lewis'],['2004-04-24','2005-11-09','vitali'],['2005-11-09','2006-08-12','rahman'],['2006-08-12','2008-03-08','maskajew'],['2008-03-08','2008-10-11','peter'],['2008-10-11','2013-12-16','vitali'],['2014-05-10','2015-01-17','stiverne'],['2015-01-17','2020-02-22','wilder'],['2020-02-22','2024-05-18','fury'],['2024-05-18','2026-06-26','usyk'],['2026-06-27','','kabayel']],
+IBF:[['1983-12-11','1985-09-21','holmes'],['1985-09-21','1987-02-26','mspinks'],['1987-05-30','1987-08-01','tucker'],['1987-08-01','1990-02-11','tyson'],['1990-02-11','1990-10-25','douglas'],['1990-10-25','1992-11-13','holyfield'],['1992-11-13','1993-11-06','bowe'],['1993-11-06','1994-04-22','holyfield'],['1994-04-22','1994-11-05','moorer'],['1994-11-05','1995-06-29','foreman'],['1996-06-22','1997-11-08','moorer'],['1997-11-08','1999-11-13','holyfield'],['1999-11-13','2001-04-22','lewis'],['2001-04-22','2001-11-17','rahman'],['2001-11-17','2002-09-05','lewis'],['2002-12-14','2006-04-22','byrd'],['2006-04-22','2015-11-28','wladimir'],['2015-11-28','2015-12-08','fury'],['2016-01-16','2016-04-09','martin'],['2016-04-09','2019-06-01','joshua'],['2019-06-01','2019-12-07','ruizjr'],['2019-12-07','2021-09-25','joshua'],['2021-09-25','2024-06-25','usyk'],['2024-06-26','2025-07-19','dubois'],['2025-07-19','2026-06-26','usyk'],['2026-08-29','','hrgovic']],
+WBO:[['1989-05-06','1991-01-11','Francesco Damiani'],['1991-01-11','1991-12-28','Ray Mercer'],['1992-05-15','1993-02-08','moorer'],['1993-06-07','1993-10-29','Tommy Morrison'],['1993-10-29','1994-03-19','Michael Bentt'],['1994-03-19','1995-03-11','Herbie Hide'],['1995-03-11','1996-05-05','bowe'],['1996-06-29','1997-01-29','Henry Akinwande'],['1997-06-28','1999-06-26','Herbie Hide'],['1999-06-26','2000-04-01','vitali'],['2000-04-01','2000-10-14','byrd'],['2000-10-14','2003-03-08','wladimir'],['2003-03-08','2003-10-07','sanders'],['2004-04-10','2006-04-01','brewster'],['2006-04-01','2006-11-04','ljachowitsch'],['2006-11-04','2007-06-02','briggs'],['2007-06-02','2008-02-23','ibragimow'],['2008-02-23','2015-11-28','wladimir'],['2015-11-28','2016-10-12','fury'],['2016-12-10','2018-03-31','parker'],['2018-03-31','2019-06-01','joshua'],['2019-06-01','2019-12-07','ruizjr'],['2019-12-07','2021-09-25','joshua'],['2021-09-25','2025-11-17','usyk'],['2025-11-17','2026-05-09','wardley'],['2026-05-09','','dubois']],
+REGL:[['2011-08-27','2013-10-05','powetkin'],['2014-07-06','2016-03-05','tschagajew'],['2016-03-05','2016-05-12','browne'],['2016-05-12','2016-07-25','tschagajew'],['2017-11-25','2021-01-29','charr'],['2021-01-29','2022-06-11','bryan'],['2022-06-11','2023-08-26','dubois'],['2023-08-31','2024-12-07','charr'],['2024-12-07','2025-12-12','pulew'],['2025-12-12','2026-06-26','gassiev'],['2026-12-11','','gassiev']]
+};
+var RN={WBA:'WBA',WBC:'WBC',IBF:'IBF',WBO:'WBO',REGL:'WBA regulär'},RC={WBA:'purple',WBC:'green',IBF:'blue',WBO:'orange',REGL:'muted'};
+/* Noch aktiv = 2025 oder 2026 noch gekämpft. Wert = Titel, leer = Ex-Weltmeister */
+var AKTIV={joshua:'WBA Super',kabayel:'WBC',hrgovic:'IBF',dubois:'WBO',gassiev:'WBA regulär',usyk:'Linearer Champion',fury:'',wilder:'',wardley:'',parker:'',ruizjr:'',martin:'',mccall:'',browne:'',pulew:''};
+/* Aktuelle Weltmeister: Gürtel, Boxer-id, Zusatz */
+var JETZT=[['WBC','kabayel','seit Juni 2026'],['IBF','hrgovic','seit Aug. 2026'],['WBO','dubois','seit Mai 2026'],['WBA','joshua','Super-Titel seit Dez. 2026']];
+/* Letzte Meldung */
+var NEWS={t:'11.12.2026 · Cardiff',x:'Anthony Joshua hat Tyson Fury nach Punkten besiegt (Mehrheitsentscheidung: 116:112, 116:112, 114:114) und ist neuer WBA-Superchampion – sein dritter WM-Titel. Im Vorkampf verlor Ex-Weltmeister Deontay Wilder durch K. o. in Runde 3 gegen Martin Bakole. Oleksandr Usyk gilt weiter als linearer Champion.'};
+/* Nächste Kämpfe: [Datum JJJJ-MM-TT oder '', Zeitraum, Boxer A, Boxer B, Titel, Ort, Status, Hinweis] */
+var TERMINE=[
+['2027-01-30','','Daniel Dubois','Joseph Parker','WBO-Weltmeisterschaft','Manchester','FEST','Dubois verteidigt seinen Titel zum zweiten Mal.'],
+['','1. Quartal 2027','Filip Hrgović','Frank Sánchez','IBF-Weltmeisterschaft','Zagreb (geplant)','GEPLANT','Pflichtverteidigung – muss laut IBF bis 1. März 2027 stattfinden. Termin und Halle noch offen.'],
+['','bis Sept. 2027','Anthony Joshua','Murat Gassijew','WBA-Weltmeisterschaft','Ort offen','ANGEORDNET','Die WBA verlangt diesen Kampf innerhalb von neun Monaten. Die Lager sollen sich bis etwa 26. Januar 2027 einigen.'],
+['','Sommer 2027','Agit Kabayel','Daniel Dubois','Vereinigung WBC + WBO','Deutschland (im Gespräch)','IM GESPRÄCH','Nur wenn Dubois im Januar gegen Parker gewinnt.']
+];
+
 B.sort(function(a,b){return a.y-b.y});
-/* Noch aktiv (Stand 15.12.2026): Wert = aktueller Gürtel, leer = Ex-Weltmeister */
-var AKTIV={joshua:'WBA Super',kabayel:'WBC',hrgovic:'IBF',dubois:'WBO',gassiev:'WBA regulär',usyk:'Linearer Champion',fury:'',wilder:'',wardley:'',parker:'',ruizjr:'',martin:''};
-B.forEach(function(b){if(b.i in AKTIV){b.akt=1;b.gurt=AKTIV[b.i]}});
-var byName={};B.forEach(function(b){byName[b.n]=b});
+var byName={},byId={};
+B.forEach(function(b){byName[b.n]=b;byId[b.i]=b;if(b.i in AKTIV){b.akt=1;b.gurt=AKTIV[b.i]}b.now=0});
+JETZT.forEach(function(j){byId[j[1]].now=1});
 var $=function(id){return document.getElementById(id)};
+function each(p,f){[].forEach.call(p,f)}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 function ko(m){return /K\.o\.|Aufgabe/.test(m)}
 function rec(b){return b.w==null?'–':b.w+'-'+b.l+(b.d?'-'+b.d:'')}
-var era='0',such='';
+function wm(b){return b.q.filter(function(f){return f[4]!=='n'})}
+function zahl(b){var q=wm(b),s=q.filter(function(f){return f[2]==='S'});return {t:q.length,s:s.length,x:s.filter(function(f){return ko(f[3])}).length}}
+function quote(b){return b.k==null?null:Math.round(b.k/b.w*100)}
+function dt(s){var a=s.split('-');return new Date(+a[0],a[1]-1,+a[2])}
+function de(s){return s.split('-').reverse().join('.')}
+function norm(s){return s.toLowerCase().replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[„“"']/g,'')}
+var such0={};function sname(n){return such0[n]||(such0[n]=norm(n+' '+(ALIAS[n]||'')))}
+function trifft(n,w){var h=sname(n);return w.every(function(x){return h.indexOf(x)>=0})}
+function gurte(b){return b.t.map(function(t){return b.reg&&t==='WBA'?'WBA regulär':t}).join(' · ')}
+function nach(b){return b.n.replace(/ Jr\.$/,'').split(' ').pop()+(/ Jr\.$/.test(b.n)?' Jr.':'')}
+function ersterTitel(i){var m=i==='frazier'?'1968-03-04':''; /* Frazier: zuerst Titel der New Yorker Kommission */for(var g in REG)REG[g].forEach(function(r){if(r[2]===i&&(!m||r[0]<m))m=r[0]});return m}
 
+/* ---------- Startseite ---------- */
+var era='0',such='';
+function kopf(){
+  each(document.querySelectorAll('[data-stand]'),function(x){x.textContent='Stand '+STAND});
+  $('now').innerHTML=JETZT.map(function(j){var b=byId[j[1]];
+    return '<button class="belt" style="--c:var(--'+RC[j[0]]+')" data-go="'+b.i+'"><b>'+j[0]+'</b><strong>'+fl(b.f,22)+' '+esc(b.n)+'</strong><small>'+rec(b)+' · '+esc(j[2])+'</small></button>'}).join('');
+  $('news').innerHTML='<b>'+esc(NEWS.t)+'</b>'+esc(NEWS.x);
+}
 function liste(){
-  var s=such.toLowerCase(),out=B.filter(function(b){
-    if(era==='u'&&!b.u)return false;
-    if(era==='a'&&!b.akt)return false;
-    if(era!=='0'&&era!=='u'&&era!=='a'){var e=+era;if(e===1960){if(b.y>=1980)return false}else if(b.y<e||b.y>=e+10)return false}
-    if(!s)return true;
-    if(b.n.toLowerCase().indexOf(s)>=0)return true;
-    return b.q.some(function(f){return f[1].toLowerCase().indexOf(s)>=0});
+  var w=norm(such).split(/\s+/).filter(Boolean),da=[],geg=[];
+  B.forEach(function(b){
+    if(w.length){if(trifft(b.n,w))da.push([b,'']);else{var g=b.q.filter(function(f){return trifft(f[1],w)})[0];if(!g)TERMINE.forEach(function(t){if(!g&&(t[2]===b.n&&trifft(t[3],w)))g=[0,t[3]+' (kommender Kampf)']});if(g)geg.push([b,g[1]])}return}
+    if(era==='u'&&!b.u||era==='a'&&!b.akt)return;
+    var e=+era;if(e){if(e===1960){if(b.y>=1980)return}else if(b.y<e||b.y>=e+10)return}
+    da.push([b,'']);
   });
+  var out=da.concat(geg);
   $('count').textContent=out.length+' Boxer';
-  $('list').innerHTML=out.map(function(b){
-    return '<button class="card" data-go="'+b.i+'"><span class="flag">'+fl(b.f,28)+'<em>'+b.f+'</em></span><span class="mid"><b>'+esc(b.n)+(b.u?' <span class="crown" title="unumstritten">♛</span>':'')+'</b><span>'+(b.akt?'<i class="dot">●</i> ':'')+(BIO[b.i]&&BIO[b.i][2]?'✝ '+BIO[b.i][2].slice(6)+' · ':'')+esc(b.r)+' · '+b.t.join(' ')+'</span></span><span class="rec">'+rec(b)+(b.k!=null?'<small>'+b.k+' K.O.</small>':'')+'</span></button>';
-  }).join('')||'<p class="hint">Nichts gefunden.</p>';
+  $('leer').classList.toggle('hid',!such);
+  each(document.querySelectorAll('.nurstart'),function(x){x.classList.toggle('hid',!!w.length)});
+  $('list').innerHTML=out.map(function(o){var b=o[0],tot=BIO[b.i]&&BIO[b.i][2];
+    return '<button class="card" data-go="'+b.i+'"><span class="flag">'+fl(b.f,28)+'<em>'+b.f+'</em></span><span class="mid"><b>'+esc(b.n)+(b.u?' <i class="crown" title="unumstritten">♛</i>':'')+'</b><span>'+(b.akt?'<i class="dot" title="noch aktiv">●</i> ':'')+esc(b.r)+'</span><span>'+(tot?'✝ '+tot.slice(6)+' · ':'')+esc(gurte(b))+'</span>'+(o[1]?'<span class="gg">gegen '+esc(o[1])+'</span>':'')+'</span><span class="rec">'+rec(b)+(b.k!=null?'<small>'+b.k+' K.O.</small>':'')+'</span></button>';
+  }).join('')||'<p class="hint">Nichts gefunden. Probiere nur den Nachnamen.</p>';
+}
+function naechster(b){var x='';TERMINE.forEach(function(t){if(x||t[6]==='IM GESPRÄCH')return;var g=t[2]===b.n?t[3]:t[3]===b.n?t[2]:'';if(g)x=(t[6]==='ANGEORDNET'?'Angeordneter Kampf: ':'Nächster Kampf: ')+(t[0]?de(t[0]):t[1])+' gegen '+g});return x}
+function aktiv(){
+  var a=B.filter(function(b){return b.akt&&!b.now}).sort(function(x,y){return (x.gurt?0:1)-(y.gurt?0:1)||y.y-x.y});
+  $('akcount').textContent=a.length+' Boxer';
+  $('aktiv').innerHTML=a.map(function(b){var nx=naechster(b);
+    return '<button class="ak" data-go="'+b.i+'" style="--c:var(--'+(b.gurt?'purple':'blue')+')"><small>'+esc(b.gurt||'Ex-Weltmeister')+'</small><b>'+fl(b.f,20)+' '+esc(b.n)+'</b><span class="r">'+rec(b)+(b.k!=null?'<i>'+b.k+' K.O.</i>':'')+'</span>'+(nx?'<em>'+esc(nx)+'</em>':'')+'</button>'}).join('');
+}
+function termine(){
+  var h=new Date();h.setHours(0,0,0,0);
+  function nm(x){var o=byName[x];return o?'<button class="nm" data-go="'+o.i+'">'+fl(o.f,20)+' '+esc(x)+'</button>':'<span class="nm">'+esc(x)+'</span>'}
+  $('termine').innerHTML=TERMINE.map(function(t){
+    var c={FEST:'green',GEPLANT:'gold',ANGEORDNET:'blue'}[t[6]]||'muted',wann=t[1],rest='';
+    if(t[0]){var n=Math.round((dt(t[0])-h)/864e5);wann=de(t[0]);rest=n>1?' · in '+n+' Tagen':n===1?' · morgen':n===0?' · heute':' · Ergebnis folgt'}
+    return '<div class="term" style="--c:var(--'+c+')"><span class="wann">'+esc(wann)+rest+'</span><span class="stat">'+t[6]+'</span><b>'+nm(t[2])+'<i>gegen</i>'+nm(t[3])+'</b><small>'+esc(t[4])+' · '+esc(t[5])+'<br>'+esc(t[7])+'</small></div>'}).join('');
 }
 
+/* ---------- Boxer-Profil ---------- */
+function steck(b){var x=BIO[b.i];if(!x)return '';
+  var geb=tag(x[0]),m=MASS[b.i]||[],et=ersterTitel(b.i),z=[['Geboren',x[0]],['Geburtsort',esc(x[1])]];
+  z.push(x[2]?['Gestorben',x[2]+' · mit '+jahre(geb,tag(x[2]))+' Jahren']:['Alter',jahre(geb,new Date())+' Jahre']);
+  z.push(['Land',fl(b.f,20)+' '+esc(LAND[b.f])]);
+  if(et)z.push(['Erster Titel',de(et)+' · mit '+jahre(geb,dt(et))+' Jahren']);
+  if(m[0])z.push(['Größe',(m[0]/100).toFixed(2).replace('.',',')+' m']);
+  if(m[1])z.push(['Reichweite',(m[1]/100).toFixed(2).replace('.',',')+' m']);
+  z.push(['Auslage',m[2]==='R'?'Rechtsausleger (Linkshänder)':'Linksausleger (Rechtshänder)']);
+  var n=b.n.replace(/„[^“]*“ /,''),u=SUCHE[b.i]?'https://de.wikipedia.org/w/index.php?search='+encodeURIComponent(n):'https://de.wikipedia.org/wiki/'+encodeURIComponent((WIKI[b.i]||n).replace(/ /g,'_'));
+  return '<div class="box"><div class="lab">Steckbrief</div><dl class="bio">'+z.map(function(r){return '<dt>'+r[0]+'</dt><dd>'+r[1]+'</dd>'}).join('')+'</dl><div class="links"><a class="lk" target="_blank" rel="noopener" href="'+u+'">Wikipedia</a><a class="lk" target="_blank" rel="noopener" href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search='+encodeURIComponent(n+' boxer')+'">Bilder ansehen</a></div></div>';
+}
 function detail(b){
-  var tw=0,tk=0,tn=0,tu=0;
-  b.q.forEach(function(f){if(f[2]==='S'){tw++;if(ko(f[3]))tk++}else if(f[2]==='N')tn++;else if(f[2]==='U')tu++});
-  var h='<div class="hero"><div class="lab">'+fl(b.f,22)+' &nbsp;'+esc(LAND[b.f])+' · '+esc(b.b)+' · Weltmeister '+esc(b.r)+'</div><h2>'+esc(b.n)+'</h2>';
-  h+='<div class="pills">'+b.t.map(function(t){return '<button class="pill" data-info="'+t+'" style="--c:var(--gold)">ⓘ '+t+'</button>'}).join('')+(b.u?'<button class="pill" data-info="UNUM" style="--c:var(--purple)">ⓘ ♛ UNUMSTRITTEN</button>':'')+(b.now?'<span class="pill" style="--c:var(--green)">AKTUELLER WELTMEISTER</span>':'')+(b.akt&&!b.now?'<span class="pill" style="--c:var(--blue)">NOCH AKTIV</span>':'')+'</div><p>'+esc(b.x)+'</p></div>';
-  h+=steck(b);
-  if(b.w!=null){
-    var n=b.w+b.l+b.d,p=b.k!=null?b.w-b.k:null;
-    h+='<div class="stats"><div class="st"><b>'+n+'</b><span>Kämpfe</span></div><div class="st" style="--c:var(--green)"><b>'+b.w+'</b><span>Siege</span></div><div class="st" style="--c:var(--red)"><b>'+b.l+'</b><span>Niederlagen</span></div>';
-    h+='<div class="st" style="--c:var(--gold)"><b>'+(b.k!=null?b.k:'–')+'</b><span>Siege durch K.o.</span></div><div class="st" style="--c:var(--blue)"><b>'+(p!=null?p:'–')+'</b><span>Siege nicht K.o.</span></div><div class="st"><b>'+b.d+'</b><span>Unentschieden</span></div></div>';
-    if(b.k!=null){
-      var pc=Math.round(b.k/b.w*100);
-      h+='<div class="box"><div class="lab">So hat er gewonnen</div><div class="bar"><i style="width:'+(b.k/n*100)+'%;background:var(--gold)"></i><i style="width:'+(p/n*100)+'%;background:var(--blue)"></i><i style="width:'+(b.l/n*100)+'%;background:var(--red)"></i></div><div class="leg"><span><i style="background:var(--gold)"></i>K.o. '+b.k+'</span><span><i style="background:var(--blue)"></i>Punkte u. a. '+p+'</span><span><i style="background:var(--red)"></i>Niederlagen '+b.l+'</span></div><p class="hint">'+pc+' % seiner Siege waren vorzeitig.</p></div>';
-    }
-  }else{
-    h+='<div class="box"><p class="hint" style="margin:0">Für diesen Boxer liegt mir keine gesicherte Gesamtbilanz vor.</p></div>';
-  }
-  h+='<div class="box"><div class="sec" style="margin-bottom:2px"><h2 style="font-size:13.5px">WM-Kämpfe</h2><button class="ib" data-info="KO" style="min-height:30px">Abkürzungen</button><span class="lab">'+b.q.length+' · '+tw+' S · '+tn+' N'+(tu?' · '+tu+' U':'')+' · '+tk+' K.o.</span></div><div class="fights">';
+  var z=zahl(b),q=wm(b),tn=q.filter(function(f){return f[2]==='N'}).length,tu=q.filter(function(f){return f[2]==='U'}).length;
+  var h='<div class="hero"><div class="lab">'+fl(b.f,22)+' &nbsp;'+esc(LAND[b.f])+' · '+esc(b.b)+'</div><h2>'+esc(b.n)+'</h2><div class="lab">Weltmeister '+esc(b.r)+'</div><div class="pills">';
+  h+=b.t.map(function(t){return '<button class="pill" data-info="'+t+'" style="--c:var(--gold)">ⓘ '+(b.reg&&t==='WBA'?'WBA REGULÄR':t)+'</button>'}).join('');
+  if(b.u)h+='<button class="pill" data-info="UNUM" style="--c:var(--purple)">ⓘ ♛ UNUMSTRITTEN</button>';
+  if(b.now)h+='<span class="pill" style="--c:var(--green)">AKTUELLER WELTMEISTER</span>';else if(b.akt)h+='<span class="pill" style="--c:var(--blue)">NOCH AKTIV</span>';
+  var nx=naechster(b);
+  h+='</div><p>'+esc(b.x)+'</p>'+(nx?'<p class="nx">'+esc(nx)+'</p>':'')+'<button class="btn vs" data-vs="'+b.i+'">Mit anderem Boxer vergleichen ›</button></div>';
+  var n=b.w+b.l+b.d,p=b.w-b.k;
+  h+='<div class="stats"><div class="st"><b>'+n+'</b><span>Kämpfe</span></div><div class="st" style="--c:var(--green)"><b>'+b.w+'</b><span>Siege</span></div><div class="st" style="--c:var(--red)"><b>'+b.l+'</b><span>Niederlagen</span></div><div class="st" style="--c:var(--gold)"><b>'+b.k+'</b><span>Siege durch K.o.</span></div><div class="st" style="--c:var(--blue)"><b>'+p+'</b><span>Siege nicht K.o.</span></div><div class="st"><b>'+b.d+'</b><span>Unent&shy;schieden</span></div></div>';
+  h+='<div class="box"><div class="lab">So endeten seine Kämpfe</div><div class="bar"><i style="width:'+(b.k/n*100)+'%;background:var(--gold)"></i><i style="width:'+(p/n*100)+'%;background:var(--blue)"></i><i style="width:'+(b.l/n*100)+'%;background:var(--red)"></i><i style="width:'+(b.d/n*100)+'%;background:var(--muted)"></i></div><div class="leg"><span><i style="background:var(--gold)"></i>K.o. '+b.k+'</span><span><i style="background:var(--blue)"></i>Punkte u. a. '+p+'</span><span><i style="background:var(--red)"></i>Niederlagen '+b.l+'</span>'+(b.d?'<span><i style="background:var(--muted)"></i>Unentschieden '+b.d+'</span>':'')+'</div><p class="hint">K.-o.-Quote: '+quote(b)+' % seiner Siege waren vorzeitig.</p></div>';
+  h+='<div class="box"><div class="sec"><h2 style="font-size:13.5px">WM-Kämpfe</h2><button class="ib" data-info="KO">Abkürzungen</button></div><div class="lab" style="margin:-2px 0 6px">'+z.t+' Kämpfe · '+z.s+' Siege · '+tn+' Niederl.'+(tu?' · '+tu+' U':'')+' · '+z.x+' K.o.</div><div class="fights">';
   h+=b.q.map(function(f){
-    var c=f[2]==='S'?'green':f[2]==='N'?'red':f[2]==='U'?'gold':'muted',o=byName[f[1]];
-    return '<div class="fight"><span class="yr">'+f[0]+'</span><span class="res" style="--c:var(--'+c+')">'+f[2]+'</span><span class="op">'+(o?'<button data-go="'+o.i+'">'+esc(f[1])+'</button>':esc(f[1]))+'</span><span class="me">'+esc(f[3])+'</span></div>';
-  }).join('');
-  h+='</div><p class="hint">Unterstrichene Gegner waren selbst Weltmeister – antippen öffnet sie.</p></div>';
+    var c={S:'green',N:'red',U:'gold'}[f[2]]||'muted',o=byName[f[1]],e=o?'button':'div',zs=f[4]==='r'?'regulärer WBA-Titel':f[4]==='n'?'kein Verbandstitel':'';
+    return '<'+e+' class="fight"'+(o?' data-go="'+o.i+'"':'')+'><span class="yr">'+f[0]+'</span><span class="res" style="--c:var(--'+c+')">'+f[2]+'</span><span class="op">'+esc(f[1])+(o?' <i>›</i>':'')+(zs?'<small>'+zs+'</small>':'')+'</span><span class="me">'+esc(f[3])+'</span></'+e+'>'}).join('');
+  h+='</div><p class="hint">Zeilen mit › öffnen den Gegner, denn er war selbst Weltmeister.'+(b.q.length>q.length?' Kämpfe mit „kein Verbandstitel“ zählen nicht zu den WM-Kämpfen.':'')+'</p></div>'+steck(b);
   $('detail').innerHTML=h;
 }
 
+/* ---------- Rangliste ---------- */
 var rsort='k';
 function rang(){
-  var val={k:function(b){return b.k},q:function(b){return b.k==null?null:Math.round(b.k/(b.w+b.l+b.d)*100)},w:function(b){return b.w},t:function(b){return b.q.length},s:function(b){return b.q.filter(function(f){return f[2]==='S'}).length},x:function(b){return b.q.filter(function(f){return f[2]==='S'&&ko(f[3])}).length},p:function(b){return b.k==null?null:b.w-b.k}}[rsort];
+  var val={k:function(b){return b.k},q:quote,w:function(b){return b.w},t:function(b){return zahl(b).t},s:function(b){return zahl(b).s},x:function(b){return zahl(b).x},p:function(b){return b.w-b.k}}[rsort];
   var col={k:'gold',q:'orange',w:'green',t:'purple',p:'blue',s:'green',x:'gold'}[rsort];
-  var a=B.filter(function(b){return val(b)!=null}).sort(function(x,y){return val(y)-val(x)||x.n.localeCompare(y.n)});
-  var max=val(a[0])||1;
-  $('rang').innerHTML=a.map(function(b,i){
-    return '<button class="rk" data-go="'+b.i+'" style="--c:var(--'+col+')"><i>'+(i+1)+'</i><span style="min-width:0"><b>'+fl(b.f,20)+' '+esc(b.n)+'</b><span class="meter"><u style="width:'+(val(b)/max*100)+'%"></u></span></span><em>'+val(b)+(rsort==='q'?' %':'')+'</em></button>';
-  }).join('');
+  $('rtext').textContent={k:'Siege durch K. o., technischen K. o. oder Aufgabe.',q:'Anteil der vorzeitigen Siege an allen Siegen.',w:'Alle Siege der Karriere.',t:'Kämpfe um einen WM-Titel, auch reguläre WBA-Titel.',s:'Gewonnene WM-Kämpfe.',x:'Vorzeitig gewonnene WM-Kämpfe.',p:'Siege nach Punkten oder durch Disqualifikation.'}[rsort];
+  var a=B.slice().sort(function(x,y){return val(y)-val(x)||x.n.localeCompare(y.n,'de')}),max=val(a[0])||1,pl=0,vor=null;
+  $('rang').innerHTML=a.map(function(b,i){var v=val(b);if(v!==vor){pl=i+1;vor=v}
+    return '<button class="rk" data-go="'+b.i+'" style="--c:var(--'+col+')"><i>'+pl+'</i><span style="min-width:0"><b>'+fl(b.f,20)+' '+esc(b.n)+'</b><span class="meter"><u style="width:'+(v/max*100)+'%"></u></span></span><em>'+v+(rsort==='q'?' %':'')+'</em></button>'}).join('');
 }
 
+/* ---------- Vergleich ---------- */
+var va='ali',vb='tyson';
+function vergleich(){
+  var o=B.slice().sort(function(x,y){return nach(x).localeCompare(nach(y),'de')||x.n.localeCompare(y.n,'de')});
+  [['va',va],['vb',vb]].forEach(function(p){$(p[0]).innerHTML=o.map(function(b){return '<option value="'+b.i+'"'+(b.i===p[1]?' selected':'')+'>'+esc(b.n)+'</option>'}).join('')});
+  var a=byId[va],b=byId[vb],za=zahl(a),zb=zahl(b),ma=MASS[va]||[],mb=MASS[vb]||[];
+  function alt(i){var e=ersterTitel(i);return e?jahre(tag(BIO[i][0]),dt(e)):null}
+  function m(v){return v?(v/100).toFixed(2).replace('.',','):null}
+  var Z=[['Kämpfe',a.w+a.l+a.d,b.w+b.l+b.d,0],['Siege',a.w,b.w,1],['Niederlagen',a.l,b.l,-1],['K.-o.-Siege',a.k,b.k,1],['K.-o.-Quote in %',quote(a),quote(b),1],['WM-Kämpfe',za.t,zb.t,1],['WM-Siege',za.s,zb.s,1],['WM-Siege durch K.o.',za.x,zb.x,1],['Alter beim 1. Titel',alt(va),alt(vb),0],['Größe in m',ma[0],mb[0],0,m],['Reichweite in m',ma[1],mb[1],0,m]];
+  function karte(x){return '<button class="vk" data-go="'+x.i+'">'+fl(x.f,34)+'<b>'+esc(x.n)+'</b><small>'+esc(x.r)+'</small></button>'}
+  var h='<div class="vkopf">'+karte(a)+'<span>VS</span>'+karte(b)+'</div><div class="box">'+Z.map(function(r){
+    var f=r[4]||function(v){return v==null?null:v},x=r[1],y=r[2],mx=Math.max(x||0,y||0)||1,g=r[3]&&x!==y?((x>y)===(r[3]>0)?1:2):0;
+    function s(v,k){return '<span class="vz'+(g===k?' gut':'')+'">'+(f(v)==null?'–':f(v))+'</span>'}
+    return '<div class="vr"><div class="vt">'+r[0]+'</div>'+s(x,1)+'<span class="vb l"><u style="width:'+((x||0)/mx*100)+'%"></u></span><span class="vb"><u style="width:'+((y||0)/mx*100)+'%"></u></span>'+s(y,2)+'</div>'}).join('')+'</div>';
+  var d=a.q.filter(function(f){return f[1]===b.n});
+  h+='<div class="box"><div class="lab">WM-Kämpfe gegeneinander</div>'+(va===vb?'<p>Wähle zwei verschiedene Boxer.</p>':d.length?d.map(function(f){return '<p><b>'+f[0]+':</b> '+(f[2]==='U'?'Unentschieden':f[2]==='O'?'ohne Wertung':'Sieger '+esc(f[2]==='S'?a.n:b.n)+' · '+esc(f[3]))+'</p>'}).join(''):'<p>Die beiden standen sich in keinem WM-Kampf gegenüber.</p>')+'</div>';
+  $('vout').innerHTML=h;
+}
+
+/* ---------- Zeitleiste ---------- */
+var J0=1964,J1=+STAND.slice(6),jahr=J1,PX=22,HEUTE=STAND.split('.').reverse().join('-');
+function pos(s){var d=dt(s||HEUTE),a=new Date(d.getFullYear(),0,1);return (d.getFullYear()-J0+(d-a)/(365.25*864e5))*PX}
+function wer(x){return byId[x]?byId[x].n:x}
+function zeitjahr(){
+  $('zj').textContent=jahr;$('zr').value=jahr;$('zm').disabled=jahr<=J0;$('zp').disabled=jahr>=J1;
+  var v=jahr+'-01-01',n=jahr+'-12-31';
+  $('zout').innerHTML=['WBA','WBC','IBF','WBO','REGL'].map(function(g){
+    var l=REG[g].filter(function(r){return r[0]<=n&&(r[1]||'9999')>=v}),ab=REG[g][0][0].slice(0,4);
+    if(g==='REGL'&&!l.length)return '';
+    return '<div class="zg" style="--c:var(--'+RC[g]+')"><b>'+RN[g]+'</b><div>'+(l.length?l.map(function(r){var o=byId[r[2]],e=o?'button':'div';
+      return '<'+e+' class="zn"'+(o?' data-go="'+o.i+'"':'')+'><strong>'+(o?fl(o.f,20)+' ':'')+esc(wer(r[2]))+'</strong><small>'+de(r[0])+' – '+(r[1]?de(r[1]):'heute')+'</small></'+e+'>'}).join(''):'<small class="zl">'+(jahr<+ab?'gab es noch nicht (erster Titel '+ab+')':'nicht vergeben')+'</small>')+'</div></div>'}).join('');
+  var m=$('zmark');if(m)m.style.top=(jahr-J0)*PX+'px';
+}
+function zeitbild(){
+  var H=(J1+1-J0)*PX,h='<div class="zachse">';
+  for(var y=J0;y<=J1;y++)if(y%5===0&&y>J0+1||y===J0)h+='<span style="top:'+(y-J0)*PX+'px">'+y+'</span>';
+  h+='</div>';
+  ['WBA','WBC','IBF','WBO'].forEach(function(g){h+='<div class="zs" style="--c:var(--'+RC[g]+')">'+REG[g].map(function(r,i){var a=pos(r[0]),b=pos(r[1]),k=b-a,o=byId[r[2]];
+    return '<i class="'+(i%2?'z2':'')+'" style="top:'+a.toFixed(1)+'px;height:'+Math.max(2,k-1).toFixed(1)+'px" title="'+esc(wer(r[2]))+'">'+(k>=13?esc(o?nach(o):r[2].split(' ').pop()):'')+'</i>'}).join('')+'</div>'});
+  $('zbild').style.height=H+'px';$('zbild').innerHTML=h+'<div id="zmark" style="height:'+PX+'px"></div>';
+}
+
+/* ---------- Quiz ---------- */
+var Q=null;
+function mische(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function eins(a){return a[Math.floor(Math.random()*a.length)]}
+function frage(typ){
+  var b,o,r,g;
+  if(typ===0){g=eins(['WBA','WBC','IBF','WBO']);r=eins(REG[g].filter(function(r){return byId[r[2]]&&dt(r[1]||HEUTE)-dt(r[0])>200*864e5}));
+    var t=new Date((+dt(r[0])+ +dt(r[1]||HEUTE))/2),iso=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-15';if(iso<=r[0]||iso>=(r[1]||HEUTE))return frage(1);
+    var M=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
+    o=B.filter(function(x){return x.i!==r[2]&&Math.abs(x.y-t.getFullYear())<16});
+    return {f:'Wer war im '+M[t.getMonth()]+' '+t.getFullYear()+' '+g+'-Weltmeister?',r:wer(r[2]),a:[wer(r[2])].concat(mische(o).slice(0,3).map(function(x){return x.n})),e:wer(r[2])+' hielt den Titel vom '+de(r[0])+(r[1]?' bis '+de(r[1]):' bis heute')+'.',i:r[2]}}
+  if(typ===1){b=eins(B);o=B.filter(function(x){return rec(x)!==rec(b)});
+    return {f:'Wem gehört diese Bilanz: '+b.w+' Siege, '+b.l+' Niederlage'+(b.l===1?'':'n')+(b.d?', '+b.d+' Unentschieden':'')+', '+b.k+' davon durch K.o.?'.replace('davon','Siege'),r:b.n,a:[b.n].concat(mische(o).slice(0,3).map(function(x){return x.n})),e:b.n+' steht bei '+rec(b)+' mit '+b.k+' K.-o.-Siegen.',i:b.i}}
+  if(typ===2){b=eins(B.filter(function(x){return x.f!=='US'}));var L=Object.keys(LAND).filter(function(k){return k!==b.f}).map(function(k){return LAND[k]});
+    return {f:'Für welches Land steht '+b.n+' in dieser Chronik?',r:LAND[b.f],a:[LAND[b.f]].concat(mische(L).slice(0,3)),e:b.n+': '+LAND[b.f]+'.',i:b.i}}
+  if(typ===3){b=eins(B.filter(function(x){return x.q.length>2}));var c=b.q.filter(function(f){return /^[SN]$/.test(f[2])&&!/Disq/.test(f[3])&&b.q.filter(function(h){return h[0]===f[0]&&h[1]===f[1]}).length===1});if(!c.length)return frage(1);
+    var f=eins(c),s=f[2]==='S'?b.n:f[1],vl=f[2]==='S'?f[1]:b.n,k=ko(f[3]);
+    var R=s+(k?' vorzeitig':' nach Punkten');
+    return {f:'Wie endete der WM-Kampf '+b.n+' gegen '+f[1]+' im Jahr '+f[0]+'?',r:R,a:[R,s+(k?' nach Punkten':' vorzeitig'),vl+' vorzeitig',vl+' nach Punkten'],e:'Sieger: '+s+' ('+f[3]+').',i:b.i}}
+  var x=eins(B),y=eins(B),zx=zahl(x).s,zy=zahl(y).s;if(x===y||zx===zy)return frage(4);
+  var g2=zx>zy?x:y;return {f:'Wer hat mehr WM-Kämpfe gewonnen?',r:g2.n,a:[x.n,y.n],e:x.n+': '+zx+' · '+y.n+': '+zy,i:g2.i};
+}
+function quizneu(){var t=mische([0,0,0,1,1,2,3,3,4,4]),ge={};Q={n:0,p:0,f:t.map(function(k){for(var v=0;v<20;v++){var q=frage(k);if(!ge[q.f+q.r]){ge[q.f+q.r]=1;q.a=mische(q.a);return q}}return q})};quiz()}
+function best(v){try{if(v!=null)localStorage.setItem('box-quiz',v);return +localStorage.getItem('box-quiz')||0}catch(e){return 0}}
+function quiz(){
+  if(!Q){$('qout').innerHTML='<div class="box qz"><div class="lab">10 Fragen · Rekord '+best()+' von 10</div><h3>Kennst du die Könige im Ring?</h3><p>Titel, Bilanzen, Länder und Kampfausgänge. Jede Runde wird neu gemischt.</p><button class="btn gold" id="qs">Quiz starten</button></div>';return}
+  if(Q.n>=Q.f.length){var alt=best(),neu=Q.p>alt;if(neu)best(Q.p);
+    $('qout').innerHTML='<div class="box qz"><div class="lab">Ergebnis</div><h3>'+Q.p+' von '+Q.f.length+' richtig</h3><p>'+(Q.p>=9?'Weltmeisterlich!':Q.p>=6?'Starker Kampf nach Punkten.':Q.p>=3?'Angezählt, aber du stehst noch.':'Das war ein früher K.o. – ab zum Training!')+(neu?' Neuer Rekord!':' Dein Rekord: '+alt+'.')+'</p><button class="btn gold" id="qs">Noch eine Runde</button></div>';return}
+  var q=Q.f[Q.n],w=q.w;
+  $('qout').innerHTML='<div class="box qz"><div class="lab">Frage '+(Q.n+1)+' von '+Q.f.length+' · '+Q.p+' richtig</div><h3>'+esc(q.f)+'</h3>'+q.a.map(function(a,i){var c='';if(w!=null)c=a===q.r?' ok':i===w?' no':'';return '<button class="qa'+c+'" data-qa="'+i+'"'+(w!=null?' disabled':'')+'>'+(c===' ok'?'✓ ':c===' no'?'✗ ':'')+esc(a)+'</button>'}).join('')+(w!=null?'<p>'+esc(q.e)+'</p><div class="links"><button class="btn" data-go="'+q.i+'">Profil öffnen</button><button class="btn gold" id="qw">Weiter ›</button></div>':'')+'</div>';
+}
+
+/* ---------- Ansichten und Zurück ---------- */
+var cur='',scr={},fwd=false,tiefe=0,TITEL=document.title;
+try{history.scrollRestoration='manual'}catch(e){}
+function st(){try{return history.state||{}}catch(e){return {}}}
+function hash(){return (location.hash||'').replace('#','')}
 function zeige(){
-  var h=(location.hash||'').replace('#',''),b=null;
-  B.forEach(function(x){if(x.i===h)b=x});
-  var v=b?'detail':h==='rangliste'?'rang':'start';
-  $('v-start').classList.toggle('hid',v!=='start');
-  $('v-detail').classList.toggle('hid',v!=='detail');
-  $('v-rang').classList.toggle('hid',v!=='rang');
-  $('tabs').classList.toggle('hid',v==='detail');
-  $('lead').classList.toggle('hid',v!=='start');
-  [].forEach.call($('tabs').children,function(t){t.classList.toggle('on',(t.dataset.v==='rangliste')===(v==='rang'))});
-  if(b)detail(b);
-  if(v==='rang')rang();
-  window.scrollTo(0,0);
+  $('ov').classList.add('hid');
+  var h=hash(),b=byId[h],v=b?'detail':{kaempfe:'kampf',rangliste:'rang',vergleich:'vgl',zeitleiste:'zeit',quiz:'quiz'}[h]||'start';
+  if(fwd){try{history.replaceState({d:tiefe},'')}catch(e){}}
+  each(document.querySelectorAll('section'),function(s){s.classList.toggle('hid',s.id!=='v-'+v)});
+  $('tabs').classList.toggle('hid',v==='detail');$('zur').classList.toggle('hid',v!=='detail');$('lead').classList.toggle('hid',v!=='start');
+  each($('tabs').children,function(t){var an=t.dataset.v===(v==='start'?'':h);t.classList.toggle('on',an);if(an)t.setAttribute('aria-current','page');else t.removeAttribute('aria-current')});
+  if(b)detail(b);if(v==='rang')rang();if(v==='vgl')vergleich();if(v==='quiz')quiz();if(v==='zeit'){zeitbild();zeitjahr()}
+  document.title=(b?b.n:{kampf:'Nächste Kämpfe',rang:'Rangliste',vgl:'Vergleich',zeit:'Zeitleiste',quiz:'Quiz'}[v]||'')+(v==='start'?TITEL:' – Bayazit Box-Chronik');
+  var y=fwd?0:(scr[h]||0);cur=h;fwd=false;window.scrollTo(0,y);
 }
-function geh(h){if(('#'+h)===location.hash||(!h&&!location.hash)){zeige()}else{location.hash=h}}
+window.addEventListener('scroll',function(){if(hash()===cur)scr[cur]=window.scrollY},{passive:true});
+function geh(h){if(h===hash()){zeige();return}scr[cur]=window.scrollY;tiefe=(st().d||0)+1;fwd=true;
+  if(h)location.hash=h;else{try{history.pushState({d:tiefe},'',location.pathname+location.search);zeige()}catch(e){location.hash=''}}}
+window.addEventListener('hashchange',zeige);
+window.addEventListener('popstate',function(){$('ov').classList.add('hid');if(hash()!==cur&&!fwd)zeige()});
+function info(k){var x=INFO[k];if(!x)return;
+  $('sheet').innerHTML='<div class="lab">'+esc(x.s)+'</div><h3>'+esc(x.t)+'</h3><p>'+esc(x.p)+'</p>'+(x.d?'<dl>'+x.d.map(function(r){return '<dt>'+esc(r[0])+'</dt><dd>'+esc(r[1])+'</dd>'}).join('')+'</dl>':'')+'<button class="btn" id="zu">Schließen</button>';
+  $('ov').classList.remove('hid');$('zu').focus();try{history.pushState({ov:1,d:st().d||0},'')}catch(e){}}
+function infoZu(){if(st().ov)history.back();$('ov').classList.add('hid')}
 
+/* ---------- Klicks ---------- */
+function wahl(box,k,v){each(box.children,function(x){x.classList.toggle('on',x.dataset[k]===v)})}
 document.addEventListener('click',function(e){
-  if(e.target.id==='ov'||e.target.id==='zu'){infoZu();return}
-  var inf=e.target.closest('[data-info]');if(inf){info(inf.dataset.info);return}
-  var g=e.target.closest('[data-go]');if(g){geh(g.dataset.go);return}
-  var t=e.target.closest('#tabs button');if(t){geh(t.dataset.v==='rangliste'?'rangliste':'');return}
-  var c=e.target.closest('#chips button');if(c){era=c.dataset.e;[].forEach.call($('chips').children,function(x){x.classList.toggle('on',x===c)});liste();return}
-  var r=e.target.closest('#rchips button');if(r){rsort=r.dataset.r;[].forEach.call($('rchips').children,function(x){x.classList.toggle('on',x===r)});rang();return}
-  var th=e.target.closest('#themes button');if(th){thema(th.dataset.t,true)}
+  var T=e.target,t;
+  if(T.id==='ov'||T.id==='zu'){infoZu();return}
+  if(t=T.closest('#thBtn')){var auf=$('themes').classList.toggle('auf');t.setAttribute('aria-expanded',auf);return}
+  if(t=T.closest('#themes button')){thema(t.dataset.t,true);$('themes').classList.remove('auf');$('thBtn').setAttribute('aria-expanded',false);return}
+  $('themes').classList.remove('auf');
+  if(t=T.closest('[data-info]')){info(t.dataset.info);return}
+  if(t=T.closest('[data-vs]')){va=t.dataset.vs;if(vb===va)vb=va==='ali'?'tyson':'ali';geh('vergleich');return}
+  if(t=T.closest('[data-go]')){geh(t.dataset.go);return}
+  if(t=T.closest('#tabs button')){geh(t.dataset.v);return}
+  if(t=T.closest('#chips button')){era=t.dataset.e;wahl($('chips'),'e',era);liste();return}
+  if(t=T.closest('#rchips button')){rsort=t.dataset.r;wahl($('rchips'),'r',rsort);rang();return}
+  if(t=T.closest('[data-qa]')){var q=Q.f[Q.n];if(q.w==null){q.w=+t.dataset.qa;if(q.a[q.w]===q.r)Q.p++;quiz()}return}
+  if(T.id==='qs'){quizneu();return}
+  if(T.id==='qw'){Q.n++;quiz();return}
+  if(T.id==='tausch'){t=va;va=vb;vb=t;vergleich();return}
+  if(T.id==='zm'||T.id==='zp'){jahr=Math.max(J0,Math.min(J1,jahr+(T.id==='zp'?1:-1)));zeitjahr();return}
+  if(T.id==='leer'){$('q').value='';such='';liste();$('q').focus();return}
+  if(t=T.closest('#zbild')){var r=t.getBoundingClientRect();jahr=Math.max(J0,Math.min(J1,J0+Math.floor((e.clientY-r.top)/r.height*(J1+1-J0))));zeitjahr();$('zkopf').scrollIntoView({block:'start'})}
 });
-$('zur').addEventListener('click',function(){geh('')});
+$('zur').addEventListener('click',function(){if((st().d||0)>0)history.back();else geh('')});
 $('q').addEventListener('input',function(){such=this.value.trim();liste()});
-window.addEventListener('hashchange',function(){infoZu();zeige()});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')infoZu()});
-[].forEach.call(document.querySelectorAll('[data-fl]'),function(x){x.innerHTML=fl(x.dataset.fl,22)});
+$('va').addEventListener('change',function(){va=this.value;vergleich()});
+$('vb').addEventListener('change',function(){vb=this.value;vergleich()});
+$('zr').addEventListener('input',function(){jahr=+this.value;zeitjahr()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('ov').classList.contains('hid'))infoZu()});
 
-function thema(t,save){
-  var r=t;if(t==='auto'){r=(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark'}
+/* ---------- Farbschema ---------- */
+var thw='dark',mq=window.matchMedia&&matchMedia('(prefers-color-scheme: light)');
+function thema(t,save){thw=t;var r=t==='auto'?(mq&&mq.matches?'light':'dark'):t;
   document.documentElement.setAttribute('data-theme',r);
-  [].forEach.call($('themes').children,function(x){x.classList.toggle('on',x.dataset.t===t)});
-  if(save){try{localStorage.setItem('kompass-theme',t)}catch(e){}}
-}
+  each($('themes').children,function(x){var an=x.dataset.t===t;x.classList.toggle('on',an);if(an)$('thName').textContent=x.textContent});
+  var m=document.querySelector('meta[name=theme-color]');if(m)m.content=getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
+  if(save){try{localStorage.setItem('kompass-theme',t)}catch(e){}}}
+if(mq&&mq.addEventListener)mq.addEventListener('change',function(){if(thw==='auto')thema('auto')});
 thema(document.documentElement.getAttribute('data-wahl')||'dark',false);
 
 /* Zurück-Knopf nur, wenn die App über die Kompass-Startseite geöffnet wurde */
@@ -461,34 +697,9 @@ try{
   if(von){$('back').classList.remove('hid');try{sessionStorage.setItem('von-start','1')}catch(e){}}
 }catch(e){}
 
-/* Nächste Kämpfe: [Datum JJJJ-MM-TT oder '', Anzeige-Zeitraum, Boxer A, Boxer B, Titel, Ort, Status, Hinweis] */
-var TERMINE=[
-['2027-01-30','','Daniel Dubois','Joseph Parker','WBO-Weltmeisterschaft','Manchester','FEST','Dubois verteidigt seinen Titel zum zweiten Mal.'],
-['','1. Quartal 2027','Filip Hrgović','Frank Sánchez','IBF-Weltmeisterschaft','Zagreb (geplant)','GEPLANT','Pflichtverteidigung – muss laut IBF bis 1. März 2027 stattfinden. Termin und Halle noch offen.'],
-['','Sommer 2027','Agit Kabayel','Daniel Dubois','Vereinigung WBC + WBO','Deutschland (im Gespräch)','IM GESPRÄCH','Nur wenn Dubois im Januar gegen Parker gewinnt.']
-];
-function termine(){
-  var heute=new Date();heute.setHours(0,0,0,0);
-  $('termine').innerHTML=TERMINE.map(function(t){
-    var c=t[6]==='FEST'?'green':t[6]==='GEPLANT'?'gold':'muted',wann=t[1],rest='';
-    if(t[0]){var a=t[0].split('-'),d=new Date(+a[0],a[1]-1,+a[2]),n=Math.round((d-heute)/864e5);
-      wann=a[2]+'.'+a[1]+'.'+a[0];rest=n>1?' · in '+n+' Tagen':n===1?' · morgen':n===0?' · heute':' · Ergebnis folgt'}
-    function nm(x){var o=byName[x];return o?'<button data-go="'+o.i+'" style="all:unset;cursor:pointer;border-bottom:1px dashed var(--line2)">'+esc(x)+'</button>':esc(x)}
-    return '<div class="term" style="--c:var(--'+c+')"><span class="wann">'+esc(wann)+rest+'</span><span class="stat">'+t[6]+'</span><b>'+nm(t[2])+' – '+nm(t[3])+'</b><small>'+esc(t[4])+' · '+esc(t[5])+'<br>'+esc(t[7])+'</small></div>';
-  }).join('');
-}
-function aktiv(){
-  var rang=function(b){return b.now?0:b.gurt?1:2};
-  var a=B.filter(function(b){return b.akt}).sort(function(x,y){return rang(x)-rang(y)||y.y-x.y});
-  $('akcount').textContent=a.length+' Boxer';
-  $('aktiv').innerHTML=a.map(function(b){
-    var c=b.now?'gold':b.gurt?'purple':'blue',lbl=b.gurt?(b.now?'Weltmeister ':'')+b.gurt:'Ex-Weltmeister',nx='';
-    TERMINE.forEach(function(t){if(nx||t[6]==='IM GESPRÄCH')return;var g=t[2]===b.n?t[3]:t[3]===b.n?t[2]:'';
-      if(g){var w=t[0]?t[0].split('-').reverse().join('.'):t[1];nx='Nächster Kampf: '+w+' gegen '+g}});
-    return '<button class="ak" data-go="'+b.i+'" style="--c:var(--'+c+')"><small>'+esc(lbl)+'</small><b>'+fl(b.f,20)+' '+esc(b.n)+'</b><span class="r">'+rec(b)+(b.k!=null?'<i>'+b.k+' K.O.</i>':'')+'</span>'+(nx?'<em>'+esc(nx)+'</em>':'')+'</button>';
-  }).join('');
-}
-liste();termine();aktiv();zeige();
+$('zr').min=J0;$('zr').max=J1;$('zahl').textContent=B.length;
+kopf();liste();termine();aktiv();fwd=!hash();zeige();
+
 </script>
 <script>if("serviceWorker" in navigator&&location.protocol==="https:"&&/kompassapps\.de$/.test(location.hostname))navigator.serviceWorker.register("sw.js").catch(function(){})</script>
 </body>
